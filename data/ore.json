@@ -229,6 +229,15 @@
       "ore": 0.5,
       "issue": "",
       "nota": "Stesura issue milestone, formato data AAAA-MM-GG, tabella controllo documentale ridotta"
+    },
+    {
+      "id": "2026-11-23-Ric02P-mx21zz9o",
+      "persona": "Ric02P",
+      "data": "2026-11-23",
+      "ruolo": "amministratore",
+      "ore": 1,
+      "issue": "",
+      "nota": "Stesura issue bozza AdR, bozza PdP, ddb, verbali e risoluzione #80 e #81 in Documenti"
     }
   ]
 }
