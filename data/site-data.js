@@ -901,6 +901,46 @@ window.SITE_DATA = {
       "term": "Template",
       "lang": "en",
       "def": "Modello con una struttura già pronta, usato per creare documenti, issue o pull request."
+    },
+    {
+      "term": "Validazione",
+      "id": "validazione",
+      "def": "Conferma formale della proponente che un prodotto dell'analisi risponde alle sue esigenze."
+    },
+    {
+      "term": "Stand-up",
+      "id": "stand-up",
+      "lang": "en",
+      "def": "Breve incontro periodico con la proponente per aggiornamenti e chiarimenti sui requisiti."
+    },
+    {
+      "term": "UML",
+      "id": "uml",
+      "lang": "en",
+      "def": "Unified Modeling Language: linguaggio grafico standard per modellare sistemi software (casi d'uso, sequenza, componenti, classi)."
+    },
+    {
+      "term": "Business Requirements",
+      "id": "business-requirements",
+      "lang": "en",
+      "def": "Requisiti di livello più alto: spiegano perché il prodotto esiste e quale valore deve dare alla proponente, senza descrivere il comportamento del sistema."
+    },
+    {
+      "term": "User Story Mapping",
+      "id": "user-story",
+      "lang": "en",
+      "def": "Descrizione breve di una funzionalità dal punto di vista dell'utente"
+    },
+    {
+      "term": "Use Case",
+      "id": "use-case",
+      "lang": "en",
+      "def": "Descrizione testuale strutturata di come un attore raggiunge un obiettivo con il sistema, con scenario principale ed estensioni."
+    },
+    {
+      "term": "Modello di Cockburn",
+      "id": "cockburn",
+      "def": "Formato di Alistair Cockburn per scrivere i casi d'uso"
     }
   ],
   "members": [
