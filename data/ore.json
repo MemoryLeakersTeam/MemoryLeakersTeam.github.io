@@ -220,6 +220,15 @@
       "ore": 0.5,
       "issue": "Documenti#62",
       "nota": "verifica delle milestone"
+    },
+    {
+      "id": "2026-11-20-Ric02P-mx21w6gy",
+      "persona": "Ric02P",
+      "data": "2026-11-20",
+      "ruolo": "amministratore",
+      "ore": 0.5,
+      "issue": "",
+      "nota": "Stesura issue milestone, formato data AAAA-MM-GG, tabella controllo documentale ridotta"
     }
   ]
 }
