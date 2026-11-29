@@ -238,6 +238,15 @@
       "ore": 1,
       "issue": "",
       "nota": "Stesura issue bozza AdR, bozza PdP, ddb, verbali e risoluzione #80 e #81 in Documenti"
+    },
+    {
+      "id": "2026-11-28-Ric02P-mx222kmg",
+      "persona": "Ric02P",
+      "data": "2026-11-28",
+      "ruolo": "amministratore",
+      "ore": 0.5,
+      "issue": "Documenti#107",
+      "nota": "Stesura e risoluzione"
     }
   ]
 }
