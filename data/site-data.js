@@ -78,6 +78,14 @@ window.SITE_DATA = {
           "url": "pdf/rtb/verbali_esterni/2026-11-18-vargroup-signed.pdf",
           "sorgente": "RTB/Verbali_esterni/2026-11-18-vargroup.typ",
           "versione": "1.0.0"
+        },
+        {
+          "cat": "Diapositive",
+          "name": "Diario di bordo 2026-11-30",
+          "date": "2026-11-30",
+          "url": "pdf/rtb/diario_di_bordo/2026-11-30.pdf",
+          "sorgente": "RTB/Diario_di_bordo/2026-11-30.pdf",
+          "versione": "607f83fb"
         }
       ],
       "visible": true
