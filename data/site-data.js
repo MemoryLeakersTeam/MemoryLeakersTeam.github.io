@@ -949,6 +949,10 @@ window.SITE_DATA = {
       "term": "Modello di Cockburn",
       "id": "cockburn",
       "def": "Formato di Alistair Cockburn per scrivere i casi d'uso"
+    },
+    {
+      "term": "Jev",
+      "def": "Classificatore che distingue le domande che si possono salvare in una cache semantica da quelle che richiedono informazioni riservate."
     }
   ],
   "members": [
