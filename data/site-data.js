@@ -911,7 +911,7 @@ window.SITE_DATA = {
       "term": "Stand-up",
       "id": "stand-up",
       "lang": "en",
-      "def": "Breve incontro periodico con la proponente per aggiornamenti e chiarimenti sui requisiti."
+      "def": "Breve incontro periodico con la proponente per aggiornamenti e chiarimenti."
     },
     {
       "term": "UML",
@@ -927,7 +927,7 @@ window.SITE_DATA = {
     },
     {
       "term": "User Story Mapping",
-      "id": "user-story",
+      "id": "user-story-mapping",
       "lang": "en",
       "def": "Descrizione breve di una funzionalità dal punto di vista dell'utente"
     },
