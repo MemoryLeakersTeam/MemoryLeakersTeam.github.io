@@ -274,6 +274,15 @@
       "ore": 3,
       "issue": "",
       "nota": "Verifica issues #71, #78, #79, #81, #87, #88, #89, 90, #91, #93, #97, #98, #101, #106, #110"
+    },
+    {
+      "id": "2026-11-23-JJ-jacopo24-mx695od8",
+      "persona": "JJ-jacopo24",
+      "data": "2026-11-23",
+      "ruolo": "analista",
+      "ore": 1.5,
+      "issue": "Documenti#117",
+      "nota": "requisiti obbligatori della dashboard"
     }
   ]
 }
