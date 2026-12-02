@@ -292,6 +292,15 @@
       "ore": 1.5,
       "issue": "Documenti#91",
       "nota": "prima bozza del Piano di Progetto"
+    },
+    {
+      "id": "2026-11-30-JJ-jacopo24-mx69e5mj",
+      "persona": "JJ-jacopo24",
+      "data": "2026-11-30",
+      "ruolo": "analista",
+      "ore": 1.5,
+      "issue": "Documenti#106",
+      "nota": "revisione del Piano di Progetto"
     }
   ]
 }
