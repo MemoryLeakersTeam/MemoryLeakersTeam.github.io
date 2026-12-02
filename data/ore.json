@@ -283,6 +283,15 @@
       "ore": 1.5,
       "issue": "Documenti#117",
       "nota": "requisiti obbligatori della dashboard"
+    },
+    {
+      "id": "2026-11-23-JJ-jacopo24-mx69btvc",
+      "persona": "JJ-jacopo24",
+      "data": "2026-11-23",
+      "ruolo": "analista",
+      "ore": 1.5,
+      "issue": "Documenti#91",
+      "nota": "prima bozza del Piano di Progetto"
     }
   ]
 }
