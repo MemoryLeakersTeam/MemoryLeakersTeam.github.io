@@ -301,6 +301,15 @@
       "ore": 1.5,
       "issue": "",
       "nota": ""
+    },
+    {
+      "id": "2026-11-27-ttteo-opbfy850",
+      "persona": "ttteo",
+      "data": "2026-11-27",
+      "ruolo": "analista",
+      "ore": 3,
+      "issue": "Documenti#87",
+      "nota": "requisiti opzionali e desiderabili della dashboard (#118, #119) e stesura dell'AdR (#87)"
     }
   ]
 }
