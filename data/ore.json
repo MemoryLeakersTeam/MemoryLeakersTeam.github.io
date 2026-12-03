@@ -301,6 +301,15 @@
       "ore": 1.5,
       "issue": "Documenti#106",
       "nota": "revisione del Piano di Progetto"
+    },
+    {
+      "id": "2026-11-30-Matteomarcon-mx7ai4y5",
+      "persona": "Matteomarcon",
+      "data": "2026-11-30",
+      "ruolo": "responsabile",
+      "ore": 1.5,
+      "issue": "",
+      "nota": ""
     }
   ]
 }
