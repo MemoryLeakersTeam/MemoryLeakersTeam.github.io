@@ -310,6 +310,15 @@
       "ore": 3,
       "issue": "Documenti#87",
       "nota": "requisiti opzionali e desiderabili della dashboard (#118, #119) e stesura dell'AdR (#87)"
+    },
+    {
+      "id": "2026-11-30-Kyara-Prot-mx7qwann",
+      "persona": "Kyara-Prot",
+      "data": "2026-11-30",
+      "ruolo": "analista",
+      "ore": 2,
+      "issue": "Documenti#114",
+      "nota": ""
     }
   ]
 }
