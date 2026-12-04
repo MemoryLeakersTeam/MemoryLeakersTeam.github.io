@@ -953,6 +953,11 @@ window.SITE_DATA = {
     {
       "term": "Jev",
       "def": "Classificatore che distingue le domande che si possono salvare in una cache semantica da quelle che richiedono informazioni riservate."
+    },
+    {
+      "term": "Piano di qualifica",
+      "id": "piano-di-qualifica",
+      "def": "Documento progettuale che definisce gli obiettivi di qualità per i processi e per il prodotto software, stabilendo le metriche da adottare, le soglie di accettabilità e le strategie di verifica e validazione per garantire il raggiungimento dei requisiti previsti."
     }
   ],
   "members": [
