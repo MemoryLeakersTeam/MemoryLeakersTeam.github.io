@@ -550,7 +550,7 @@ window.SITE_DATA = {
     },
     {
       "term": "Requisiti funzionali",
-      "def": "Descrizione delle funzionalità e dei comportamenti specifici che il software deve eseguire."
+      "def": "Requisiti che descrivono le funzionalità, i servizi e i comportamenti specifici che il software deve eseguire in risposta a determinati input o stimoli."
     },
     {
       "term": "Requisiti qualitativi",
@@ -974,6 +974,25 @@ window.SITE_DATA = {
       "term": "Piano di qualifica",
       "id": "piano-di-qualifica",
       "def": "Documento progettuale che definisce gli obiettivi di qualità per i processi e per il prodotto software, stabilendo le metriche da adottare, le soglie di accettabilità e le strategie di verifica e validazione per garantire il raggiungimento dei requisiti previsti."
+    },
+    {
+      "term": "Attore",
+      "id": "attore",
+      "def": "Ruolo assunto da un utente o da un sistema esterno che interagisce con il sistema all'interno di uno o più casi d'uso per raggiungere un obiettivo."
+    },
+    {
+      "term": "Requisiti non funzionali",
+      "id": "requisiti-non-funzionali",
+      "def": "Requisiti che stabiliscono come il sistema svolge le sue funzioni, definendo qualità e prestazioni misurabili come affidabilità, sicurezza, usabilità e manutenibilità."
+    },
+    {
+      "term": "Requisiti di vincolo",
+      "id": "requisiti-di-vincolo",
+      "def": "Limiti imposti al sistema da capitolato, proponente, normative o dominio, quali specifiche tecnologie obbligatorie o licenze d'uso."
+    },
+    {
+      "term": "Tracciamento",
+      "def": "Collegamento tra un requisito, le sue origini (fonti, casi d'uso) e ciò che lo realizza (progettazione, codice, test), per verificarne completezza ed economicità."
     }
   ],
   "members": [
