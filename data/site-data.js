@@ -1001,6 +1001,74 @@ window.SITE_DATA = {
     {
       "term": "Tracciamento",
       "def": "Collegamento tra un requisito, le sue origini (fonti, casi d'uso) e ciò che lo realizza (progettazione, codice, test), per verificarne completezza ed economicità."
+    },
+    {
+      "term": "ADR",
+      "def": "(Architecture Decision Record) - Documento breve che registra una scelta di architettura: contesto, alternative considerate, decisione presa e conseguenze."
+    },
+    {
+      "term": "Analisi dinamica",
+      "def": "Verifica che esegue il prodotto con prove (test), per confrontare il comportamento reale con quello atteso."
+    },
+    {
+      "term": "Analisi statica",
+      "def": "Verifica che non richiede di eseguire il prodotto: si legge e si controlla la documentazione o il codice, a mano o con strumenti automatici."
+    },
+    {
+      "term": "Cache hit",
+      "lang": "en",
+      "def": "Richiesta per cui la cache trova una risposta già salvata e la restituisce senza chiamare il modello."
+    },
+    {
+      "term": "Complessità ciclomatica",
+      "def": "Numero di cammini indipendenti in una funzione: più è alto, più la funzione è difficile da capire e da testare."
+    },
+    {
+      "term": "Copertura del codice",
+      "def": "Percentuale di istruzioni o di rami del codice eseguiti dai test: misura quanta parte del codice è stata provata."
+    },
+    {
+      "term": "Cruscotto di valutazione",
+      "def": "Parte del Piano di Qualifica che riporta, sprint per sprint, le misure delle metriche, il loro giudizio e le misure correttive."
+    },
+    {
+      "term": "Earned Value",
+      "lang": "en",
+      "def": "(Valore guadagnato) - Costo preventivato del lavoro già completato. Confrontato con il costo sostenuto (Actual Cost) e con il costo del lavoro pianificato (Planned Value), dà gli indici CPI e SPI."
+    },
+    {
+      "term": "Indice di Gulpease",
+      "def": "Indice che misura la leggibilità di un testo in italiano in base alla lunghezza di frasi e parole: più è alto, più il testo è facile da leggere."
+    },
+    {
+      "term": "Inspection",
+      "lang": "en",
+      "def": "Lettura mirata di un documento o di un codice per cercare difetti in punti precisi, di solito con una checklist."
+    },
+    {
+      "term": "Metrica",
+      "def": "Misura quantitativa di una caratteristica di un processo o di un prodotto, con una formula e due soglie: valore accettabile e valore ottimo."
+    },
+    {
+      "term": "Test di accettazione",
+      "def": "Test svolto con il proponente per confermare che il prodotto soddisfi le sue attese."
+    },
+    {
+      "term": "Test di regressione",
+      "def": "Riesecuzione dei test già superati dopo una modifica, per accertare che il comportamento già verificato non sia stato compromesso."
+    },
+    {
+      "term": "Test di sistema",
+      "def": "Test che verifica sul sistema completo, senza conoscerne la logica interna, che i requisiti dell'Analisi dei Requisiti siano soddisfatti."
+    },
+    {
+      "term": "Verifica",
+      "def": "Controllo che il risultato di un'attività rispetti le Norme di Progetto e i requisiti e non abbia introdotto errori. Prepara la validazione."
+    },
+    {
+      "term": "Walkthrough",
+      "lang": "en",
+      "def": "Lettura critica a largo spettro di un documento o di un codice, svolta insieme all'autore, per trovare difetti senza sapere in anticipo dove cercarli."
     }
   ],
   "members": [
