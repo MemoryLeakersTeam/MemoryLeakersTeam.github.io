@@ -102,6 +102,14 @@ window.SITE_DATA = {
           "url": "pdf/rtb/verbali_esterni/2026-11-27-vargroup-signed.pdf",
           "sorgente": "RTB/Verbali_esterni/2026-11-27-vargroup.typ",
           "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-12-01",
+          "date": "2026-12-01",
+          "url": "pdf/rtb/verbali_interni/2026-12-01.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-12-01.typ",
+          "versione": "1.0.0"
         }
       ],
       "visible": true
