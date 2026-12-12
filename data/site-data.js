@@ -1069,6 +1069,34 @@ window.SITE_DATA = {
       "term": "Walkthrough",
       "lang": "en",
       "def": "Lettura critica a largo spettro di un documento o di un codice, svolta insieme all'autore, per trovare difetti senza sapere in anticipo dove cercarli."
+    },
+    {
+      "term": "Percentile",
+      "id": "percentile",
+      "def": "Valore sotto il quale cade una certa percentuale delle misure. Per esempio, se il 95° percentile del tempo di risposta è 0,4 s, 95 richieste su 100 ricevono la risposta in 0,4 s o meno. Si usa al posto della media perché tiene conto anche delle richieste più lente."
+    },
+    {
+      "term": "Region",
+      "id": "region",
+      "lang": "en",
+      "def": "Area geografica in cui un fornitore cloud, come AWS, ospita i propri servizi e conserva i dati, per esempio EU (Francoforte). La region scelta influisce su prezzi, tempi di risposta e rispetto delle norme sulla protezione dei dati."
+    },
+    {
+      "term": "Cache miss",
+      "id": "cache-miss",
+      "lang": "en",
+      "def": "Esito di una ricerca in cache che non trova una risposta adatta alla richiesta. La richiesta passa quindi al modello, che genera una risposta nuova. È il contrario di cache hit."
+    },
+    {
+      "term": "Latenza",
+      "id": "latenza",
+      "def": "Tempo che passa tra l'invio di una richiesta e l'arrivo della risposta. Nel progetto conta soprattutto l'extra-latenza, cioè il tempo che la cache semantica aggiunge a ogni richiesta rispetto a LiteLLM senza di essa."
+    },
+    {
+      "term": "Claude Desktop",
+      "id": "claude-desktop",
+      "lang": "en",
+      "def": "Applicazione per computer di Anthropic con cui si dialoga con i modelli Claude. La proponente la usa come client collegato a LiteLLM per porre domande ai modelli."
     }
   ],
   "members": [
