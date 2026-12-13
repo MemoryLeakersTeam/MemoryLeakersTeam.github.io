@@ -387,18 +387,17 @@
   $("o-form").addEventListener("submit", async (e) => {
     e.preventDefault();
     const msg = $("o-msg"), persona = $("o-persona").value, data_ = $("o-data").value, h = Number($("o-ore").value);
-    const repo = $("o-repo").value, n = $("o-issue").value.trim(), issue = repo && n ? `${repo}#${n}` : "";
-    if ((repo && !n) || (!repo && n)) return setMsg(msg, "Per collegare un'issue scegli il repository e scrivi il numero.", "err");
+    const issue = O.parseIssues($("o-issue").value);
+    if (issue === null) return setMsg(msg, "Issue non valida: scrivi i numeri separati da virgole (139 per Documenti, sito#13, poc#5).", "err");
     if (!issue && !$("o-nota").value.trim()) return setMsg(msg, "Indica l'issue su cui hai lavorato oppure, se l'attività non ne ha una, una nota che la descrive.", "err");
     if (!(h >= 0.5 && h <= 12 && Math.round(h * 2) === h * 2)) return setMsg(msg, "Le ore vanno da 0,5 a 12, a passi di 0,5.", "err");
     if (data_ < ((ore && ore.inizio) || "2026-11-03")) return setMsg(msg, "Le ore si contano dal 3 novembre 2026.", "err");
     if (data_ > O.today()) return setMsg(msg, "La data non può essere nel futuro.", "err");
-    if (issue && !O.ISSUE_RE.test(issue)) return setMsg(msg, "Issue non valida.", "err");
     const v = { id: `${data_}-${persona}-${Date.now().toString(36)}`, persona, data: data_, ruolo: $("o-ruolo").value, ore: h, issue, nota: $("o-nota").value.trim() };
     $("o-submit").disabled = true; setMsg(msg, "Registro le ore…");
     try {
       await oreMutate((d) => { (d.voci ||= []).push(v); }, `Admin: registra ore ${persona} ${data_}`);
-      $("o-ore").value = ""; $("o-issue").value = ""; $("o-repo").value = ""; $("o-nota").value = "";
+      $("o-ore").value = ""; $("o-issue").value = ""; $("o-nota").value = "";
       setMsg(msg, "Ore registrate. La pagina Ore si aggiorna in uno o due minuti.", "ok");
     } catch (err) { setMsg(msg, explain(err), "err"); }
     renderOre();

@@ -206,11 +206,7 @@
             <label>Data<input id="o-data" type="date" required></label>
             <label>Ruolo<select id="o-ruolo" required></select></label>
             <label>Ore <span class="opt">(a passi di 0,5)</span><input id="o-ore" type="number" required min="0.5" max="12" step="0.5" inputmode="decimal"></label>
-            <fieldset>
-              <legend>Issue collegata <span class="opt">(oppure una nota)</span></legend>
-              <label>Repository<select id="o-repo"><option value="">Nessuna issue</option><option>Documenti</option><option>MemoryLeakersTeam.github.io</option></select></label>
-              <label>Numero<input id="o-issue" type="number" min="1" step="1" inputmode="numeric"></label>
-            </fieldset>
+            <label>Issue <span class="opt">(una o più, separate da virgole: 139 è Documenti#139; sito#13, poc#5 per gli altri repository)</span><input id="o-issue" placeholder="139, sito#13"></label>
             <label>Nota <span class="opt">(obbligatoria se non c'è l'issue)</span><input id="o-nota" maxlength="120"></label>
             <div class="row"><button class="btn" type="submit" id="o-submit">Registra ore</button></div>
           </form>

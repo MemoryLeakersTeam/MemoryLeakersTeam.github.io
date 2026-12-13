@@ -46,7 +46,7 @@ La pagina pubblica `/ore` mostra le ore svolte da ciascun componente, per ruolo,
 
 **Registrare le ore**: nel pannello admin, scheda **Ore**. Ogni registrazione o eliminazione è un commit su `data/ore.json` che si pubblica subito, senza «Salva e pubblica»; se due persone registrano insieme il pannello rilegge il file e riprova, quindi nessuna voce va persa. Il token dà accesso al repository e non limita le ore alla propria persona: la cronologia dei commit mostra chi ha scritto cosa.
 
-Formato di `data/ore.json`: `preventivo` (ore e tariffa per ruolo, ore per persona e ruolo, con il login GitHub come identificativo), `sprint` (`id`, `dal`, `al`) e `voci` (`id`, `persona`, `data` AAAA-MM-GG, `ruolo`, `ore`, `issue` nella forma `Repository#numero`, `nota`).
+Formato di `data/ore.json`: `preventivo` (ore e tariffa per ruolo, ore per persona e ruolo, con il login GitHub come identificativo), `sprint` (`id`, `dal`, `al`) e `voci` (`id`, `persona`, `data` AAAA-MM-GG, `ruolo`, `ore`, `issue` nella forma `Repository#numero`, o più issue separate da virgole, `nota`).
 
 ## Pubblicazione automatica dei documenti
 
