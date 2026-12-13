@@ -1097,6 +1097,11 @@ window.SITE_DATA = {
       "id": "claude-desktop",
       "lang": "en",
       "def": "Applicazione per computer di Anthropic con cui si dialoga con i modelli Claude. La proponente la usa come client collegato a LiteLLM per porre domande ai modelli."
+    },
+    {
+      "term": "anonimizzazione",
+      "id": "anonimizzazione",
+      "def": "Processo di rimozione, oscuramento o sostituzione delle informazioni personali identificabili e dei dati sensibili presenti nei messaggi di una richiesta prima che questa venga elaborata o memorizzata, al fine di tutelare la riservatezza degli utenti ed evitare la condivisione involontaria di informazioni riservate tra richieste diverse."
     }
   ],
   "members": [
