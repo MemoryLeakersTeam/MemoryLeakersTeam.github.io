@@ -40,7 +40,7 @@ La pagina pubblica `/ore` mostra le ore svolte da ciascun componente, per ruolo,
 **Regole d'uso** (da riportare anche nel Way of Working):
 
 - Si registrano solo le **ore produttive** svolte **dal 3 novembre 2026** (aggiudicazione). **Le riunioni non sono ore produttive.**
-- Ognuno registra le proprie ore **entro la fine dello sprint**, a passi di 0,5 h, col ruolo ricoperto in quel momento e, se esiste, l'issue su cui ha lavorato.
+- Ognuno registra le proprie ore **entro la fine dello sprint**, a passi di 0,5 h, col ruolo ricoperto in quel momento e l'issue su cui ha lavorato o, se l'attività non ne ha una, una nota che la descrive: il pannello non salva una registrazione senza issue e senza nota.
 - Gli sprint durano due settimane e partono il 3 novembre (elenco in `data/ore.json`, modificabile se il calendario cambia).
 - Le ore previste per persona e per ruolo vengono dalla Dichiarazione degli impegni: se cambiano, si aggiorna `preventivo` in `data/ore.json`.
 
