@@ -1110,6 +1110,11 @@ window.SITE_DATA = {
       "term": "anonimizzazione",
       "id": "anonimizzazione",
       "def": "Processo di rimozione, oscuramento o sostituzione delle informazioni personali identificabili e dei dati sensibili presenti nei messaggi di una richiesta prima che questa venga elaborata o memorizzata, al fine di tutelare la riservatezza degli utenti ed evitare la condivisione involontaria di informazioni riservate tra richieste diverse."
+    },
+    {
+      "term": "Finestra di contesto conversazionale",
+      "id": "finestra-contesto-conversazionale",
+      "def": "Numero massimo configurabile di turni precedenti di una conversazione che il sistema seleziona e combina con l'ultima domanda dell'utente per completarne il significato prima della generazione dell'embedding."
     }
   ],
   "members": [
