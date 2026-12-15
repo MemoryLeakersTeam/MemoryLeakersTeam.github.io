@@ -126,6 +126,14 @@ window.SITE_DATA = {
           "url": "pdf/rtb/verbali_interni/2026-12-09.pdf",
           "sorgente": "RTB/Verbali_interni/2026-12-09.typ",
           "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-12-11 Var Group firmato",
+          "date": "2026-12-11",
+          "url": "pdf/rtb/verbali_esterni/2026-12-11-vargroup-signed.pdf",
+          "sorgente": "RTB/Verbali_esterni/2026-12-11-vargroup.typ",
+          "versione": "2.0.0"
         }
       ],
       "visible": true
