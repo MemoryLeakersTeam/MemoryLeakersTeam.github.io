@@ -118,6 +118,14 @@ window.SITE_DATA = {
           "url": "pdf/rtb/diario_di_bordo/2026-12-14.pdf",
           "sorgente": "RTB/Diario_di_bordo/2026-12-14.pdf",
           "versione": "57b5e959"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-12-09",
+          "date": "2026-12-09",
+          "url": "pdf/rtb/verbali_interni/2026-12-09.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-12-09.typ",
+          "versione": "1.0.0"
         }
       ],
       "visible": true
