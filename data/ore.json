@@ -328,6 +328,15 @@
       "ore": 1.5,
       "issue": "",
       "nota": ""
+    },
+    {
+      "id": "2026-12-11-jeidi19-mxosiaoi",
+      "persona": "jeidi19",
+      "data": "2026-12-11",
+      "ruolo": "analista",
+      "ore": 6,
+      "issue": "Documenti#160",
+      "nota": ""
     }
   ]
 }
