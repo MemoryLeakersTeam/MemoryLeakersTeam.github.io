@@ -11,6 +11,22 @@
 
   const sprintOf = (ore, date) => (ore.sprint || []).find((s) => s.dal <= date && date <= s.al) || null;
   const issueUrl = (ref) => { const m = ISSUE_RE.exec(ref || ""); return m ? `https://github.com/MemoryLeakersTeam/${m[1]}/issues/${m[2]}` : ""; };
+  // Nomi brevi dei repository nel modulo delle ore: un numero da solo è un'issue di Documenti
+  const REPO = { documenti: "Documenti", sito: "MemoryLeakersTeam.github.io", "memoryleakersteam.github.io": "MemoryLeakersTeam.github.io", poc: "PoC" };
+  // Divide un elenco di issue separate da virgole: "Documenti#139, PoC#5" → ["Documenti#139", "PoC#5"]
+  const refs = (s) => String(s || "").split(",").map((x) => x.trim()).filter(Boolean);
+  // Trasforma quello che si scrive nel modulo ("139, sito#13") nel formato salvato; null se un pezzo non è valido
+  const parseIssues = (text) => {
+    const out = [];
+    for (const p of refs(text)) {
+      const m = /^(?:([a-z.]+)#|#)?(\d+)$/i.exec(p);
+      const repo = m && REPO[(m[1] || "documenti").toLowerCase()];
+      if (!repo || !(Number(m[2]) > 0)) return null;
+      const ref = `${repo}#${Number(m[2])}`;
+      if (!out.includes(ref)) out.push(ref);
+    }
+    return out.join(", ");
+  };
 
   /* Riepilogo: totali per persona, per ruolo, per sprint. Le voci sono solo in aggiunta, quindi tutto si calcola in lettura. */
   function summarize(ore) {
@@ -46,8 +62,8 @@
     return [head, ...rows].map((r) => r.map(csvCell).join(",")).join("\n") + "\n";
   }
 
-  window.MLOre = { ROLES, ISSUE_RE, summarize, sprintOf, issueUrl, toCsv, today, num, esc };
-
+  window.MLOre = { ROLES, ISSUE_RE, summarize, sprintOf, issueUrl, refs, parseIssues, toCsv, today, num, esc };
+  
   /* ---------- pagina pubblica ---------- */
   const root = document.getElementById("ore-root");
   if (!root) return;
@@ -114,8 +130,8 @@
     drawChart(s, cum, t);
 
     const voci = [...(ore.voci || [])].sort((a, b) => b.data.localeCompare(a.data) || a.persona.localeCompare(b.persona));
-    $("ore-voci").innerHTML = voci.length ? voci.map((v) => { const u = issueUrl(v.issue);
-      return `<tr><td>${day(v.data)}</td><td>${esc(nameOf(v.persona))}</td><td>${esc(roleName(v.ruolo))}</td><td class="n">${num(v.ore)}</td><td>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(v.issue)}<span class="sr-only"> (si apre in una nuova scheda)</span></a>` : ""}</td><td>${esc(v.nota)}</td></tr>`; }).join("")
+    $("ore-voci").innerHTML = voci.length ? voci.map((v) => { const links = refs(v.issue).map((r) => { const u = issueUrl(r); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(r)}<span class="sr-only"> (si apre in una nuova scheda)</span></a>` : esc(r); }).join(", ");
+      return `<tr><td>${day(v.data)}</td><td>${esc(nameOf(v.persona))}</td><td>${esc(roleName(v.ruolo))}</td><td class="n">${num(v.ore)}</td><td>${links}</td><td>${esc(v.nota)}</td></tr>`; }).join("")
       : '<tr><td colspan="6" class="empty">Nessuna ora registrata.</td></tr>';
     $("ore-voci-count").textContent = `(${voci.length})`;
     $("ore-warn").hidden = !s.fuoriSprint;
