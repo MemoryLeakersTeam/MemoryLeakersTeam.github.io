@@ -391,6 +391,15 @@
       "ore": 1,
       "issue": "Documenti#139, MemoryLeakersTeam.github.io#13",
       "nota": "consuntivo delle ore: Norme e modulo del sito"
+    },
+    {
+      "id": "2026-12-14-JJ-jacopo24-mxp404er",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-14",
+      "ruolo": "amministratore",
+      "ore": 0.5,
+      "issue": "Documenti#113, Documenti#125, Documenti#157",
+      "nota": ""
     }
   ]
 }
