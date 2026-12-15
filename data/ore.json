@@ -382,6 +382,15 @@
       "ore": 1,
       "issue": "",
       "nota": "apertura e aggiornamento delle issue dello sprint 3"
+    },
+    {
+      "id": "2026-12-14-JJ-jacopo24-mxp3x7db",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-14",
+      "ruolo": "amministratore",
+      "ore": 1,
+      "issue": "Documenti#139, MemoryLeakersTeam.github.io#13",
+      "nota": "consuntivo delle ore: Norme e modulo del sito"
     }
   ]
 }
