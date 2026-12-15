@@ -355,6 +355,24 @@
       "ore": 1,
       "issue": "Documenti#164",
       "nota": ""
+    },
+    {
+      "id": "2026-12-14-ttteo-mxp1bs8v",
+      "persona": "ttteo",
+      "data": "2026-12-14",
+      "ruolo": "verificatore",
+      "ore": 3,
+      "issue": "Documenti#133",
+      "nota": ""
+    },
+    {
+      "id": "2026-12-14-ttteo-mxp1bs8w",
+      "persona": "ttteo",
+      "data": "2026-12-14",
+      "ruolo": "responsabile",
+      "ore": 3,
+      "issue": "Documenti#131, Documenti#132, Documenti#162",
+      "nota": ""
     }
   ]
 }
