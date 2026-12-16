@@ -409,6 +409,15 @@
       "ore": 0.5,
       "issue": "Documenti#154, Documenti#144, Documenti#145, Documenti#167, Documenti#168",
       "nota": ""
+    },
+    {
+      "id": "2026-12-13-Ric02P-mxq3blbe",
+      "persona": "Ric02P",
+      "data": "2026-12-13",
+      "ruolo": "analista",
+      "ore": 6,
+      "issue": "Documenti#142",
+      "nota": ""
     }
   ]
 }
