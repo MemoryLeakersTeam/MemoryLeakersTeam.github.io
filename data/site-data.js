@@ -10,151 +10,6 @@ window.SITE_DATA = {
   ],
   "baselines": [
     {
-      "id": "rtb",
-      "title": "Requirements & Technology Baseline",
-      "titleLang": "en",
-      "sub": "RTB: requisiti e tecnologie",
-      "items": [
-        {
-          "cat": "Diapositive",
-          "name": "Diario di bordo 2026-11-09",
-          "date": "2026-11-09",
-          "url": "pdf/rtb/diario_di_bordo/2026-11-09.pdf",
-          "sorgente": "RTB/Diario_di_bordo/2026-11-09.pdf",
-          "versione": "bc70aac9"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-11-03",
-          "date": "2026-11-03",
-          "url": "pdf/rtb/verbali_interni/2026-11-03.pdf",
-          "sorgente": "RTB/Verbali_interni/2026-11-03.typ",
-          "versione": "2.0.0"
-        },
-        {
-          "cat": "Diapositive",
-          "name": "Diario di bordo 2026-11-16",
-          "date": "2026-11-16",
-          "url": "pdf/rtb/diario_di_bordo/2026-11-16.pdf",
-          "sorgente": "RTB/Diario_di_bordo/2026-11-16.pdf",
-          "versione": "ae5de7fe"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-11-10",
-          "date": "2026-11-10",
-          "url": "pdf/rtb/verbali_interni/2026-11-10.pdf",
-          "sorgente": "RTB/Verbali_interni/2026-11-10.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali esterni",
-          "name": "Verbale esterno 2026-11-13 Var Group firmato",
-          "date": "2026-11-13",
-          "url": "pdf/rtb/verbali_esterni/2026-11-13-vargroup-signed.pdf",
-          "sorgente": "RTB/Verbali_esterni/2026-11-13-vargroup.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-11-17",
-          "date": "2026-11-17",
-          "url": "pdf/rtb/verbali_interni/2026-11-17.pdf",
-          "sorgente": "RTB/Verbali_interni/2026-11-17.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Diapositive",
-          "name": "Diario di bordo 2026-11-23",
-          "date": "2026-11-23",
-          "url": "pdf/rtb/diario_di_bordo/2026-11-23.pdf",
-          "sorgente": "RTB/Diario_di_bordo/2026-11-23.pdf",
-          "versione": "ec6830c8"
-        },
-        {
-          "cat": "Verbali esterni",
-          "name": "Verbale esterno 2026-11-18 Var Group firmato",
-          "date": "2026-11-18",
-          "url": "pdf/rtb/verbali_esterni/2026-11-18-vargroup-signed.pdf",
-          "sorgente": "RTB/Verbali_esterni/2026-11-18-vargroup.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Diapositive",
-          "name": "Diario di bordo 2026-11-30",
-          "date": "2026-11-30",
-          "url": "pdf/rtb/diario_di_bordo/2026-11-30.pdf",
-          "sorgente": "RTB/Diario_di_bordo/2026-11-30.pdf",
-          "versione": "607f83fb"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-11-24",
-          "date": "2026-11-24",
-          "url": "pdf/rtb/verbali_interni/2026-11-24.pdf",
-          "sorgente": "RTB/Verbali_interni/2026-11-24.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali esterni",
-          "name": "Verbale esterno 2026-11-27 Var Group firmato",
-          "date": "2026-11-27",
-          "url": "pdf/rtb/verbali_esterni/2026-11-27-vargroup-signed.pdf",
-          "sorgente": "RTB/Verbali_esterni/2026-11-27-vargroup.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-12-01",
-          "date": "2026-12-01",
-          "url": "pdf/rtb/verbali_interni/2026-12-01.pdf",
-          "sorgente": "RTB/Verbali_interni/2026-12-01.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Diapositive",
-          "name": "Diario di bordo 2026-12-14",
-          "date": "2026-12-14",
-          "url": "pdf/rtb/diario_di_bordo/2026-12-14.pdf",
-          "sorgente": "RTB/Diario_di_bordo/2026-12-14.pdf",
-          "versione": "57b5e959"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-12-09",
-          "date": "2026-12-09",
-          "url": "pdf/rtb/verbali_interni/2026-12-09.pdf",
-          "sorgente": "RTB/Verbali_interni/2026-12-09.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali esterni",
-          "name": "Verbale esterno 2026-12-11 Var Group firmato",
-          "date": "2026-12-11",
-          "url": "pdf/rtb/verbali_esterni/2026-12-11-vargroup-signed.pdf",
-          "sorgente": "RTB/Verbali_esterni/2026-12-11-vargroup.typ",
-          "versione": "2.0.0"
-        }
-      ],
-      "visible": true
-    },
-    {
-      "id": "poc",
-      "title": "Proof of Concept",
-      "titleLang": "en",
-      "sub": "PoC: prototipo che dimostra la fattibilità tecnica",
-      "items": [],
-      "visible": false
-    },
-    {
-      "id": "pb",
-      "title": "Product Baseline",
-      "titleLang": "en",
-      "sub": "PB: prodotto finale",
-      "items": [],
-      "visible": false
-    },
-    {
       "id": "candidatura",
       "title": "Candidatura",
       "sub": "Presentazione del gruppo e scelta del capitolato",
@@ -298,6 +153,151 @@ window.SITE_DATA = {
         }
       ],
       "visible": true
+    },
+    {
+      "id": "rtb",
+      "title": "Requirements & Technology Baseline",
+      "titleLang": "en",
+      "sub": "RTB: requisiti e tecnologie",
+      "items": [
+        {
+          "cat": "Diapositive",
+          "name": "Diario di bordo 2026-11-09",
+          "date": "2026-11-09",
+          "url": "pdf/rtb/diario_di_bordo/2026-11-09.pdf",
+          "sorgente": "RTB/Diario_di_bordo/2026-11-09.pdf",
+          "versione": "bc70aac9"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-11-03",
+          "date": "2026-11-03",
+          "url": "pdf/rtb/verbali_interni/2026-11-03.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-11-03.typ",
+          "versione": "2.0.0"
+        },
+        {
+          "cat": "Diapositive",
+          "name": "Diario di bordo 2026-11-16",
+          "date": "2026-11-16",
+          "url": "pdf/rtb/diario_di_bordo/2026-11-16.pdf",
+          "sorgente": "RTB/Diario_di_bordo/2026-11-16.pdf",
+          "versione": "ae5de7fe"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-11-10",
+          "date": "2026-11-10",
+          "url": "pdf/rtb/verbali_interni/2026-11-10.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-11-10.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-11-13 Var Group firmato",
+          "date": "2026-11-13",
+          "url": "pdf/rtb/verbali_esterni/2026-11-13-vargroup-signed.pdf",
+          "sorgente": "RTB/Verbali_esterni/2026-11-13-vargroup.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-11-17",
+          "date": "2026-11-17",
+          "url": "pdf/rtb/verbali_interni/2026-11-17.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-11-17.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Diapositive",
+          "name": "Diario di bordo 2026-11-23",
+          "date": "2026-11-23",
+          "url": "pdf/rtb/diario_di_bordo/2026-11-23.pdf",
+          "sorgente": "RTB/Diario_di_bordo/2026-11-23.pdf",
+          "versione": "ec6830c8"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-11-18 Var Group firmato",
+          "date": "2026-11-18",
+          "url": "pdf/rtb/verbali_esterni/2026-11-18-vargroup-signed.pdf",
+          "sorgente": "RTB/Verbali_esterni/2026-11-18-vargroup.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Diapositive",
+          "name": "Diario di bordo 2026-11-30",
+          "date": "2026-11-30",
+          "url": "pdf/rtb/diario_di_bordo/2026-11-30.pdf",
+          "sorgente": "RTB/Diario_di_bordo/2026-11-30.pdf",
+          "versione": "607f83fb"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-11-24",
+          "date": "2026-11-24",
+          "url": "pdf/rtb/verbali_interni/2026-11-24.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-11-24.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-11-27 Var Group firmato",
+          "date": "2026-11-27",
+          "url": "pdf/rtb/verbali_esterni/2026-11-27-vargroup-signed.pdf",
+          "sorgente": "RTB/Verbali_esterni/2026-11-27-vargroup.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-12-01",
+          "date": "2026-12-01",
+          "url": "pdf/rtb/verbali_interni/2026-12-01.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-12-01.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Diapositive",
+          "name": "Diario di bordo 2026-12-14",
+          "date": "2026-12-14",
+          "url": "pdf/rtb/diario_di_bordo/2026-12-14.pdf",
+          "sorgente": "RTB/Diario_di_bordo/2026-12-14.pdf",
+          "versione": "57b5e959"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-12-09",
+          "date": "2026-12-09",
+          "url": "pdf/rtb/verbali_interni/2026-12-09.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-12-09.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-12-11 Var Group firmato",
+          "date": "2026-12-11",
+          "url": "pdf/rtb/verbali_esterni/2026-12-11-vargroup-signed.pdf",
+          "sorgente": "RTB/Verbali_esterni/2026-12-11-vargroup.typ",
+          "versione": "2.0.0"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "id": "poc",
+      "title": "Proof of Concept",
+      "titleLang": "en",
+      "sub": "PoC: prototipo che dimostra la fattibilità tecnica",
+      "items": [],
+      "visible": false
+    },
+    {
+      "id": "pb",
+      "title": "Product Baseline",
+      "titleLang": "en",
+      "sub": "PB: prodotto finale",
+      "items": [],
+      "visible": false
     }
   ],
   "glossary": [

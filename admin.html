@@ -3,39 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f1f5f2">
+  <meta name="theme-color" content="#305b57">
   <meta name="robots" content="noindex, nofollow">
-  <title>Area riservata · MemoryLeakers</title>
+  <title>Area riservata · Memory Leakers</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="preload" href="fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/admin.css">
-  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
-  <header class="nav" id="top">
-    <a class="brand" href="/"><img src="img/logo-mark.png" alt="" width="23" height="34"><span>Memory<b>Leakers</b></span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav aria-label="Principale" id="menu">
-      <ul>
-        <li><a href="/#candidatura">Candidatura</a></li>
-        <li><a href="/#rtb">RTB</a></li>
-        <li><a href="/#poc">PoC</a></li>
-        <li><a href="/#pb">PB</a></li>
-        <li><a href="/glossario">Glossario</a></li>
-        <li><a href="/ore">Ore</a></li>
-        <li><a href="/chi-siamo">Chi siamo</a></li>
-        <li><a href="/contatti">Contatti</a></li>
-      </ul>
-    </nav>
-  </header>
+  <div class="top">
+    <header class="bar" id="top"><div class="nav">
+      <a class="brand" href="/"><img src="img/marchio-bianco.svg" alt="" width="34" height="34"><span>Memory Leakers</span></a>
+      <nav aria-label="Principale">
+        <ul>
+          <li><a href="/">Documenti</a></li>
+          <li><a href="/ore">Ore</a></li>
+          <li><a href="/glossario">Glossario</a></li>
+          <li><a href="/gruppo">Gruppo</a></li>
+        </ul>
+      </nav>
+    </div></header>
+    <div class="head admin-head"><div class="head-text">
+      <h1>Pannello di gestione</h1>
+      <p>Area riservata ai componenti del gruppo.</p>
+    </div></div>
+  </div>
 
-  <main class="page admin" id="contenuto" tabindex="-1">
-    <div class="eyebrow">Area riservata</div>
-    <h1 class="page-title">Pannello di gestione</h1>
-
+  <main class="admin" id="contenuto" tabindex="-1">
     <noscript><p class="empty">Il pannello richiede JavaScript.</p></noscript>
 
     <!-- ACCESSO -->
@@ -87,7 +87,7 @@
       <section role="tabpanel" id="p-docs" aria-labelledby="t-docs" tabindex="0">
         <div class="card">
           <h2 class="card-title" id="vis-title">Sezioni visibili sul sito</h2>
-          <p class="hint">Mostra le tappe man mano che il progetto avanza. Sul sito compaiono nell'ordine di questo elenco: usa le frecce per spostarle (la prima è quella in cima). Una tappa nascosta sparisce dalla pagina Documenti e dal menu; i documenti già caricati non vanno persi e riappaiono quando la riattivi.</p>
+          <p class="hint">Mostra le tappe man mano che il progetto avanza. Sul sito compaiono nell'ordine di questo elenco: usa le frecce per spostarle (la prima è quella più a sinistra). Una tappa nascosta compare come «Da pubblicare» e non si può aprire; i documenti già caricati non vanno persi e riappaiono quando la riattivi.</p>
           <fieldset class="vis" id="vis-list"><legend class="sr-only">Tappe da mostrare sul sito</legend></fieldset>
         </div>
         <div class="card">
@@ -106,7 +106,7 @@
               <input id="d-date" type="date">
             </label>
             <label class="check"><input id="d-pin" type="checkbox" aria-describedby="d-pin-hint"> Metti in evidenza</label>
-            <p class="hint" id="d-pin-hint">Il documento resta nella sua categoria ma compare per primo lì dentro, e la categoria sale in cima alla lista della tappa.</p>
+            <p class="hint" id="d-pin-hint">Il documento compare in cima alla tabella della sua tappa, con l'etichetta «In evidenza».</p>
             <fieldset>
               <legend>Dove si trova il documento</legend>
               <label class="check"><input type="radio" name="d-src" value="repo" checked> PDF già presente nel repository</label>
@@ -160,7 +160,7 @@
 
       <!-- COMPONENTI -->
       <section role="tabpanel" id="p-mem" aria-labelledby="t-mem" tabindex="0" hidden>
-        <p class="hint">Email e GitHub compaiono nella pagina Contatti, quindi inserisci solo i recapiti che il componente ha scelto di rendere pubblici.</p>
+        <p class="hint">Email e GitHub compaiono nella pagina Gruppo, quindi inserisci solo i recapiti che il componente ha scelto di rendere pubblici.</p>
         <div class="card">
           <h2 class="card-title" id="m-form-title">Aggiungi un componente</h2>
           <form id="m-form" class="form" autocomplete="off">
@@ -193,6 +193,7 @@
           </form>
         </div>
         <h2 class="card-title">Contatti del gruppo</h2>
+        <p class="hint">Nella pagina Gruppo il primo contatto è un pulsante con il testo mostrato, gli altri sono link con la loro etichetta.</p>
         <div id="c-list"></div>
       </section>
 
@@ -218,8 +219,17 @@
     </div>
   </main>
 
-  <footer><p>© 2026 MemoryLeakers</p></footer>
-
+  <footer><div class="wrap">
+    <div class="foot-about">
+      <a class="brand" href="/"><img src="img/marchio-bianco.svg" alt="" width="34" height="34"><span>Memory Leakers</span></a>
+      <p>Gruppo 3 del progetto di Ingegneria del Software, Università degli Studi di Padova, anno accademico 2026/27.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="mailto:memoryleakersteam@gmail.com">memoryleakersteam@gmail.com</a></li>
+      <li><a href="https://github.com/MemoryLeakersTeam" target="_blank" rel="noopener">GitHub<span class="sr-only"> (si apre in una nuova scheda)</span></a></li>
+      <li><a href="/admin">Area riservata</a></li>
+    </ul>
+  </div></footer>
   <script src="data/site-data.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/slug.js"></script>

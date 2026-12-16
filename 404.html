@@ -3,45 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f1f5f2">
-  <title>Pagina non trovata · MemoryLeakers</title>
+  <meta name="theme-color" content="#305b57">
+  <title>Pagina non trovata · Memory Leakers</title>
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
-  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
-  <header class="nav" id="top">
-    <a class="brand" href="/"><img src="/img/logo-mark.png" alt="" width="23" height="34"><span>Memory<b>Leakers</b></span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav aria-label="Principale" id="menu">
-      <ul>
-        <li><a href="/#candidatura">Candidatura</a></li>
-        <li><a href="/#rtb">RTB</a></li>
-        <li><a href="/#poc">PoC</a></li>
-        <li><a href="/#pb">PB</a></li>
-        <li><a href="/glossario">Glossario</a></li>
-        <li><a href="/ore">Ore</a></li>
-        <li><a href="/chi-siamo">Chi siamo</a></li>
-        <li><a href="/contatti">Contatti</a></li>
-      </ul>
-    </nav>
-  </header>
+  <div class="top">
+    <header class="bar" id="top"><div class="nav">
+      <a class="brand" href="/"><img src="/img/marchio-bianco.svg" alt="" width="34" height="34"><span>Memory Leakers</span></a>
+      <nav aria-label="Principale">
+        <ul>
+          <li><a href="/">Documenti</a></li>
+          <li><a href="/ore">Ore</a></li>
+          <li><a href="/glossario">Glossario</a></li>
+          <li><a href="/gruppo">Gruppo</a></li>
+        </ul>
+      </nav>
+    </div></header>
+    <div class="head">
+      <div class="head-text">
+        <h1>Pagina non trovata</h1>
+        <p>Forse il link è vecchio, oppure l'indirizzo contiene un errore.</p>
+      </div>
+    </div>
+  </div>
+  <img class="crumble" src="/img/blocchi.svg" alt="" width="1440" height="176">
 
-  <main class="page" id="contenuto" tabindex="-1">
-    <div class="eyebrow">Errore 404</div>
-    <h1 class="page-title">Questa pagina ha perso un pezzo di memoria</h1>
-    <p class="lead">Non troviamo la pagina che cercavi. Forse il link è vecchio, oppure l'indirizzo contiene un errore.</p>
-    <p><a class="btn" href="/">Torna alla home</a></p>
+  <main id="contenuto" tabindex="-1">
+    <p><a class="btn" href="/">Torna ai documenti</a></p>
   </main>
 
-  <footer>
-    <p>© 2026 MemoryLeakers · <a href="https://github.com/MemoryLeakersTeam" target="_blank" rel="noopener">GitHub<span class="sr-only"> (si apre in una nuova scheda)</span></a> · <a href="/admin">Area riservata</a></p>
-  </footer>
-  <script src="/data/site-data.js"></script>
+  <footer><div class="wrap">
+    <div class="foot-about">
+      <a class="brand" href="/"><img src="/img/marchio-bianco.svg" alt="" width="34" height="34"><span>Memory Leakers</span></a>
+      <p>Gruppo 3 del progetto di Ingegneria del Software, Università degli Studi di Padova, anno accademico 2026/27.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="mailto:memoryleakersteam@gmail.com">memoryleakersteam@gmail.com</a></li>
+      <li><a href="https://github.com/MemoryLeakersTeam" target="_blank" rel="noopener">GitHub<span class="sr-only"> (si apre in una nuova scheda)</span></a></li>
+      <li><a href="/admin">Area riservata</a></li>
+    </ul>
+  </div></footer>
   <script src="/js/nav.js"></script>
 </body>
 </html>
