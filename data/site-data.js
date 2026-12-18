@@ -1131,6 +1131,20 @@ window.SITE_DATA = {
       "term": "Finestra di contesto conversazionale",
       "id": "finestra-contesto-conversazionale",
       "def": "Numero massimo configurabile di turni precedenti di una conversazione che il sistema seleziona e combina con l'ultima domanda dell'utente per completarne il significato prima della generazione dell'embedding."
+    },
+    {
+      "term": "Roadmap",
+      "lang": "en",
+      "def": "Piano che riassume gli obiettivi e le principali attività di progetto, organizzati nel tempo."
+    },
+    {
+      "term": "Database",
+      "lang": "en",
+      "def": "Insieme strutturato di dati, organizzato per consentirne l'archiviazione, la consultazione e la modifica."
+    },
+    {
+      "term": "Intelligenza artificiale",
+      "def": "Strumento di supporto alle alle attività del gruppo, che utilizza LLM."
     }
   ],
   "members": [
