@@ -279,6 +279,14 @@ window.SITE_DATA = {
           "url": "pdf/rtb/verbali_esterni/2026-12-11-vargroup-signed.pdf",
           "sorgente": "RTB/Verbali_esterni/2026-12-11-vargroup.typ",
           "versione": "2.0.0"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-12-15",
+          "date": "2026-12-15",
+          "url": "pdf/rtb/verbali_interni/2026-12-15.pdf",
+          "sorgente": "RTB/Verbali_interni/2026-12-15.typ",
+          "versione": "1.0.0"
         }
       ],
       "visible": true
@@ -1131,6 +1139,20 @@ window.SITE_DATA = {
       "term": "Finestra di contesto conversazionale",
       "id": "finestra-contesto-conversazionale",
       "def": "Numero massimo configurabile di turni precedenti di una conversazione che il sistema seleziona e combina con l'ultima domanda dell'utente per completarne il significato prima della generazione dell'embedding."
+    },
+    {
+      "term": "Roadmap",
+      "lang": "en",
+      "def": "Piano che riassume gli obiettivi e le principali attività di progetto, organizzati nel tempo."
+    },
+    {
+      "term": "Database",
+      "lang": "en",
+      "def": "Insieme strutturato di dati, organizzato per consentirne l'archiviazione, la consultazione e la modifica."
+    },
+    {
+      "term": "Intelligenza artificiale",
+      "def": "Strumento di supporto alle alle attività del gruppo, che utilizza LLM."
     }
   ],
   "members": [
