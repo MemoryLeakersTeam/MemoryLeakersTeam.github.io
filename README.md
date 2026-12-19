@@ -84,7 +84,7 @@ Lo stesso controllo (senza `--external`) gira alla fine di ogni sincronizzazione
 - `pdf/`: i PDF pubblicati
 - `css/`, `js/`: stile e script
 - `fonts/`: IBM Plex Sans e IBM Plex Mono, ospitati da noi (licenza OFL, vedi `OFL-IBM-Plex.txt`)
-- `img/`: marchio (`marchio-bianco.svg` sul verde, `marchio-verde.svg` sul bianco), blocco sgretolato, icone e immagine di anteprima social. `favicon-512.png` serve per le immagini del profilo
+- `img/`: logo, cioè chip e nome in un solo disegno (`logo-bianco.svg` sul verde, `logo-verde.svg` sul bianco), blocco sgretolato, icone e immagine di anteprima social. `favicon-512.png` serve per le immagini del profilo
 - `tools/`, `logo/`: strumenti e logo originale, non usati dalle pagine
 
 ## Crediti

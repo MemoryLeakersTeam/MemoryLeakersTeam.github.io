@@ -35,7 +35,7 @@ h1, h2, h3 { font-weight: 600; }
 .top { background: var(--verde); color: #fff; }
 .bar { border-bottom: 1px solid rgba(255, 255, 255, .22); }
 .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding-block: 14px; }
-.brand { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 1.1875rem; font-weight: 600; letter-spacing: -.01em; }
+.brand { display: inline-flex; align-items: center; min-height: 44px; }
 .brand, .brand:hover { color: #fff; text-decoration: none; }
 .brand img { display: block; flex: none; }
 .nav ul { display: flex; flex-wrap: wrap; gap: 0 28px; list-style: none; }
@@ -265,6 +265,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   html { scroll-behavior: auto; }
 }
 @media (forced-colors: active) {
+  /* il logo è un disegno bianco: senza il suo fondo sparirebbe nei temi chiari */
+  .brand { forced-color-adjust: none; background: var(--verde); }
   .stage, .tag, .letters button { border: 1px solid CanvasText; }
   button[aria-pressed="true"] { outline: 2px solid Highlight; }
   .b-full, .h-done, .c-dot { fill: CanvasText; }
