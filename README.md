@@ -82,11 +82,24 @@ Lo stesso controllo (senza `--external`) gira alla fine di ogni sincronizzazione
 - `index.html`, `glossario.html`, `ore.html`, `gruppo.html`, `404.html`, `admin.html`: pagine (online hanno indirizzi puliti: `/`, `/glossario`, `/ore`, `/gruppo`, `/admin`)
 - `chi-siamo.html`, `contatti.html`: vecchi indirizzi, portano a `/gruppo`
 - `pdf/`: i PDF pubblicati
-- `css/`, `js/`: stile e script
+- `css/`, `js/`: stile e script (`js/head.js` disegna la testa che ruota nella home)
 - `fonts/`: IBM Plex Sans e IBM Plex Mono, ospitati da noi (licenza OFL, vedi `OFL-IBM-Plex.txt`)
 - `img/`: logo, cioè chip e nome in un solo disegno (`logo-bianco.svg` sul verde, `logo-verde.svg` sul bianco), blocco sgretolato, icone e immagine di anteprima social. `favicon-512.png` serve per le immagini del profilo
-- `tools/`, `logo/`: strumenti e logo originale, non usati dalle pagine
+- `assets/`, `tools/`, `logo/`: modello 3D della testa, strumenti e logo originale, non usati dalle pagine
+
+## Testa della home
+
+`js/head.js` disegna la testa a rete accanto al titolo. Gira da sola e si ferma con il pulsante «Ferma»; parte ferma per chi nel sistema ha scelto di ridurre le animazioni. Fino a 960 px di larghezza non compare e `js/head-data.js` non si scarica.
+
+Per rigenerare i dati della testa:
+
+```bash
+python3 tools/build_head_graph.py 900   # numero di nodi
+```
+
+Richiede `numpy` e `scipy`. Legge `assets/LeePerrySmith.glb` e scrive `js/head-data.js`.
 
 ## Crediti
 
-Font: IBM Plex, © IBM Corp., licenza SIL OFL 1.1.
+- Font: IBM Plex, © IBM Corp., licenza SIL OFL 1.1.
+- Modello 3D della testa: [Lee Perry-Smith](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith) (Infinite Realities), licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). La citazione è nel piè di pagina della home e va mantenuta.

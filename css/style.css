@@ -32,7 +32,7 @@ h1, h2, h3 { font-weight: 600; }
 .wrap, .nav, .head, main { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: 24px; }
 
 /* ---------- testata ---------- */
-.top { background: var(--verde); color: #fff; }
+.top { background: var(--verde); color: #fff; overflow-x: clip; }
 .bar { border-bottom: 1px solid rgba(255, 255, 255, .22); }
 .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding-block: 14px; }
 .brand { display: inline-flex; align-items: center; min-height: 44px; }
@@ -50,10 +50,15 @@ h1, h2, h3 { font-weight: 600; }
 .head-text p { max-width: 560px; }
 .head-side { flex: 0 1 400px; display: grid; gap: 14px; justify-items: start; }
 .head-side p { font-size: 1rem; }
-.head.hero { padding-block: 88px 72px; gap: 48px 64px; }
-.hero h1 { flex: 1 1 560px; max-width: 800px; font-size: clamp(2.5rem, 5.6vw, 4.75rem); line-height: 1.02; letter-spacing: -.035em; }
-.hero .head-side { flex-basis: 340px; gap: 24px; }
-.hero .head-side p { font-size: 1.125rem; }
+/* home: testo a sinistra e testa che ruota a destra, con le spalle che svaniscono verso i blocchi */
+.head.hero { flex-wrap: nowrap; align-items: stretch; gap: 32px; padding-block: 0; }
+.hero-text { flex: 1 1 0; min-width: 0; display: grid; align-content: center; justify-items: start; gap: 24px; padding-block: 64px 40px; }
+.hero h1 { font-size: clamp(2.5rem, 5.2vw, 4.5rem); line-height: 1.02; letter-spacing: -.035em; }
+.hero-text p { max-width: 540px; }
+.hero-head { position: relative; flex: 0 0 440px; height: 500px; }
+.hero-head canvas { position: absolute; top: 24px; left: 50%; width: 600px; height: 590px; transform: translateX(-50%); pointer-events: none; }
+.hero-head button { position: absolute; top: 24px; right: 0; min-height: 44px; padding: 8px 12px; border: 1px solid var(--salvia); background: var(--verde); color: #fff; font-size: .875rem; cursor: pointer; }
+.hero-head button:hover { background: var(--ink); }
 /* il blocco che si sgretola: una volta per superficie, sotto la testata di home e 404 */
 .crumble { display: block; width: 100%; max-width: none; height: 176px; margin-top: -1px; }
 
@@ -204,6 +209,9 @@ footer { background: var(--ink); color: #fff; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px 64px; padding-block: 48px; }
 .foot-about { display: grid; gap: 12px; max-width: 420px; }
 .foot-about p { font-size: .9375rem; color: var(--salvia); }
+.foot-about .credit { font-size: .8125rem; }
+.credit a { color: #fff; }
+.credit a:hover { color: var(--salvia); }
 .foot-links { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 0 32px; list-style: none; }
 .foot-links a { display: flex; align-items: center; min-height: 44px; color: #fff; }
 .foot-links a:hover { color: var(--salvia); }
@@ -221,10 +229,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 [hidden] { display: none !important; }
 
 /* ---------- schermi piccoli ---------- */
+/* titolo e testa non stanno affiancati: resta solo il testo (la stessa soglia è in js/head.js) */
+@media (max-width: 960px) {
+  .hero-head { display: none; }
+  .hero-text { padding-block: 64px 56px; }
+}
 @media (max-width: 700px) {
   .nav ul { gap: 0 22px; }
-  .head, .head.hero { padding-block: 44px 48px; }
-  .head-text, .head-side, .search-box, .hero h1, .hero .head-side { flex-basis: 100%; }
+  .head { padding-block: 44px 48px; }
+  .head.hero { padding-block: 0; }
+  .hero-text { padding-block: 44px 48px; }
+  .head-text, .head-side, .search-box { flex-basis: 100%; }
   .crumble { height: 120px; }
   main { padding-block: 40px 72px; }
   main > * + *, .ore section + section, .docs { margin-top: 56px; }
@@ -269,6 +284,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .brand { forced-color-adjust: none; background: var(--verde); }
   .stage, .tag, .letters button { border: 1px solid CanvasText; }
   button[aria-pressed="true"] { outline: 2px solid Highlight; }
+  .hero-head { display: none; }
   .b-full, .h-done, .c-dot { fill: CanvasText; }
   .b-empty, .h-todo { fill: GrayText; }
 }
