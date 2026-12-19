@@ -3,69 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f1f5f2">
-  <title>MemoryLeakers</title>
-  <meta name="description" content="Sito del gruppo MemoryLeakers: candidatura, RTB, PoC, PB e glossario del progetto.">
+  <meta name="theme-color" content="#305b57">
+  <title>Memory Leakers</title>
+  <meta name="description" content="Memory Leakers, gruppo di Ingegneria del Software dell'Università di Padova: documenti, ore e glossario del progetto C6 di Var Group.">
   <link rel="canonical" href="https://memoryleakersteam.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="MemoryLeakers">
-  <meta property="og:title" content="MemoryLeakers">
-  <meta property="og:description" content="Sito del gruppo MemoryLeakers: candidatura, RTB, PoC, PB e glossario del progetto.">
+  <meta property="og:site_name" content="Memory Leakers">
+  <meta property="og:title" content="Memory Leakers">
+  <meta property="og:description" content="Memory Leakers, gruppo di Ingegneria del Software dell'Università di Padova: documenti, ore e glossario del progetto C6 di Var Group.">
   <meta property="og:url" content="https://memoryleakersteam.github.io/">
   <meta property="og:image" content="https://memoryleakersteam.github.io/img/og-image.png">
-  <meta property="og:image:alt" content="Logo MemoryLeakers: un chip da cui colano cifre binarie">
+  <meta property="og:image:alt" content="Memory Leakers: caching semantico e dashboard FinOps per LiteLLM">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="preload" href="fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
-  <header class="nav" id="top">
-    <a class="brand" href="/"><img src="img/logo-mark.png" alt="" width="23" height="34"><span>Memory<b>Leakers</b></span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav aria-label="Principale" id="menu">
-      <ul>
-        <li><a href="/#candidatura">Candidatura</a></li>
-        <li><a href="/#rtb">RTB</a></li>
-        <li><a href="/#poc">PoC</a></li>
-        <li><a href="/#pb">PB</a></li>
-        <li><a href="/glossario">Glossario</a></li>
-        <li><a href="/ore">Ore</a></li>
-        <li><a href="/chi-siamo">Chi siamo</a></li>
-        <li><a href="/contatti">Contatti</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <section class="hero" aria-label="Presentazione">
-    <canvas id="scene" aria-hidden="true"></canvas>
-    <div class="hero-text">
-      <h1><img class="hero-logo" src="img/logo.png" alt="MemoryLeakers" width="1232" height="537"></h1>
+  <div class="top">
+    <header class="bar" id="top"><div class="nav">
+      <a class="brand" href="/"><img src="img/logo-bianco.svg" alt="Memory Leakers" width="204" height="34"></a>
+      <nav aria-label="Principale">
+        <ul>
+          <li><a href="/" aria-current="page">Documenti</a></li>
+          <li><a href="/ore">Ore</a></li>
+          <li><a href="/glossario">Glossario</a></li>
+          <li><a href="/gruppo">Gruppo</a></li>
+        </ul>
+      </nav>
+    </div></header>
+    <div class="head hero">
+      <h1>Caching semantico e dashboard FinOps per LiteLLM</h1>
+      <div class="head-side">
+        <p>Siamo Memory Leakers, sette studenti di Informatica a Padova. Sviluppiamo il capitolato C6 di Var Group per il corso di Ingegneria del Software.</p>
+        <a class="btn" href="#documenti">Vai ai documenti</a>
+      </div>
     </div>
-    <button type="button" class="motion-btn" id="motion-toggle">Metti in pausa l'animazione</button>
-  </section>
+  </div>
+  <img class="crumble" src="img/blocchi.svg" alt="" width="1440" height="176">
 
   <main id="contenuto" tabindex="-1">
-    <section id="documenti" aria-labelledby="h-doc">
-      <div class="eyebrow">Documentazione</div>
-      <h2 id="h-doc">Il percorso del progetto, passo dopo passo</h2>
-      <p class="lead">Qui trovi i documenti del progetto, tappa per tappa. Le nuove sezioni (PoC, PB) compaiono man mano che le attività avanzano, mentre quelle precedenti restano sempre consultabili. I sorgenti dei documenti sono nel <a class="inline" href="https://github.com/MemoryLeakersTeam/Documenti" target="_blank" rel="noopener">repository Documenti su GitHub<span class="sr-only"> (si apre in una nuova scheda)</span></a>.</p>
-      <div class="timeline" id="timeline"><noscript><p class="empty">Per vedere i documenti serve JavaScript. In alternativa trovi i sorgenti su GitHub.</p></noscript></div>
-    </section>
+    <div id="documenti">
+      <h2 class="sr-only">Documenti per tappa del progetto</h2>
+      <div class="stages" id="stages" role="group" aria-label="Tappe del progetto"></div>
+      <section class="docs" id="docs" aria-labelledby="h-doc" hidden>
+        <div class="docs-head">
+          <h2 id="h-doc">Documenti</h2>
+          <div class="filters" id="filters" role="group" aria-label="Filtra per tipo di documento"></div>
+        </div>
+        <p class="sr-only" id="docs-status" role="status"></p>
+        <div id="docs-list"></div>
+        <p class="hint">I sorgenti sono nel <a href="https://github.com/MemoryLeakersTeam/Documenti" target="_blank" rel="noopener">repository Documenti su GitHub<span class="sr-only"> (si apre in una nuova scheda)</span></a>.</p>
+      </section>
+      <noscript><p class="empty">Per vedere l'elenco dei documenti serve JavaScript. In alternativa trovi i sorgenti nel <a href="https://github.com/MemoryLeakersTeam/Documenti">repository Documenti su GitHub</a>.</p></noscript>
+    </div>
   </main>
 
-  <footer>
-    <p>© 2026 MemoryLeakers · <a href="https://github.com/MemoryLeakersTeam" target="_blank" rel="noopener">GitHub<span class="sr-only"> (si apre in una nuova scheda)</span></a> · <a href="/admin">Area riservata</a></p>
-    <p>Modello 3D della testa: <a href="https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith" target="_blank" rel="noopener">Lee Perry-Smith<span class="sr-only"> (si apre in una nuova scheda)</span></a>, licenza <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0<span class="sr-only"> (si apre in una nuova scheda)</span></a></p>
-  </footer>
+  <footer><div class="wrap">
+    <div class="foot-about">
+      <a class="brand" href="/"><img src="img/logo-bianco.svg" alt="Memory Leakers" width="204" height="34"></a>
+      <p>Gruppo 3 del progetto di Ingegneria del Software, Università degli Studi di Padova, anno accademico 2026/27.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="mailto:memoryleakersteam@gmail.com">memoryleakersteam@gmail.com</a></li>
+      <li><a href="https://github.com/MemoryLeakersTeam" target="_blank" rel="noopener">GitHub<span class="sr-only"> (si apre in una nuova scheda)</span></a></li>
+      <li><a href="/admin">Area riservata</a></li>
+    </ul>
+  </div></footer>
   <script src="data/site-data.js"></script>
   <script src="js/main.js"></script>
   <script src="js/nav.js"></script>
-  <script src="js/head-data.js"></script>
-  <script src="js/head.js"></script>
 </body>
 </html>

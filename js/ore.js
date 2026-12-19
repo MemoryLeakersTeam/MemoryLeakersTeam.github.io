@@ -4,7 +4,7 @@
   const ISSUE_RE = /^([A-Za-z0-9_.-]+)#(\d+)$/;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const num = (n) => (Math.round(n * 100) / 100).toLocaleString("it-IT");
-  const euro = (n) => n.toLocaleString("it-IT", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
+  const euro = (n) => n.toLocaleString("it-IT", { style: "currency", currency: "EUR", maximumFractionDigits: 0, useGrouping: "always" });
   const day = (d) => (/^\d{4}-\d{2}-\d{2}/.test(d) ? String(d).slice(0, 10) : d); // date in formato AAAA-MM-GG
   const today = () => { const t = new Date(); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`; };
   const sum = (a) => a.reduce((x, y) => x + y, 0);
@@ -71,18 +71,36 @@
   const members = (window.SITE_DATA && window.SITE_DATA.members) || [];
   const nameOf = (login) => (members.find((m) => (m.github || "").toLowerCase() === login.toLowerCase()) || {}).name || login;
   const roleName = (id) => (ROLES.find(([r]) => r === id) || [, id])[1];
-  const bar = (done, max, label) => `<progress max="${max || 1}" value="${Math.min(done, max || 1)}" aria-label="${esc(label)}"></progress>`;
+  /* Avanzamento a 20 blocchi: l'ultimo blocco pieno può esserlo solo in parte. */
+  const bar = (done, max, label) => {
+    const full = 20 * Math.min(max ? done / max : 0, 1), cells = Array.from({ length: 20 }, (_, i) => i);
+    const path = (list, w) => list.map((i) => `M${i * 10} 0h${w(i)}v12h-${w(i)}z`).join("");
+    const part = (i) => Math.round(80 * Math.min(full - i, 1)) / 10;
+    return `<svg role="img" aria-label="${esc(label)}" viewBox="0 0 198 12"><path class="b-empty" d="${path(cells, () => 8)}"/><path class="b-full" d="${path(cells.filter((i) => part(i) > 0), part)}"/></svg>`;
+  };
+  /* Un blocco per ogni ora prevista, pieno se l'ora è già stata svolta. Sul telefono le righe sono di più, così i blocchi restano leggibili. */
+  const narrow = matchMedia("(max-width: 700px)");
+  function drawBlocks(s) {
+    const tot = Math.round(s.prevista); if (!tot) return;
+    const rows = narrow.matches ? 21 : 7, cols = Math.ceil(tot / rows), done = Math.min(s.svolta, tot);
+    const sq = (i, w = 9) => `M${12 * Math.floor(i / rows)} ${12 * (i % rows)}h${w}v9h-${w}z`;
+    const idx = Array.from({ length: tot }, (_, i) => i), whole = Math.floor(done), rest = done - whole;
+    $("ore-blocks").innerHTML = `<svg role="img" aria-label="${num(tot)} blocchi, uno per ogni ora prevista: ${num(done)} sono pieni" viewBox="0 0 ${12 * cols - 3} ${12 * rows - 3}">` +
+      `<path class="h-todo" d="${idx.slice(whole).map((i) => sq(i)).join("")}"/><path class="h-done" d="${idx.slice(0, whole).map((i) => sq(i)).join("")}${rest ? sq(whole, 9 * rest) : ""}"/></svg>` +
+      `<p>Ogni blocco è un'ora prevista. Quelli bianchi sono le ore già svolte: ne restano ${num(Math.max(s.prevista - s.svolta, 0))}.</p>`;
+    $("ore-blocks").hidden = false;
+  }
 
   /* Grafico: ore cumulate per sprint (si ferma allo sprint in corso) contro una retta dal via al totale previsto. SVG a mano, nessuna libreria. */
   function drawChart(s, cum, t) {
-    const W = 720, H = 300, L = 52, R = 16, T = 16, B = 40, n = s.perSprint.length, max = s.prevista || 1;
+    const W = 1152, H = 360, L = 48, R = 24, T = 16, B = 40, n = s.perSprint.length, max = s.prevista || 1;
     const x = (i) => L + (W - L - R) * i / n, y = (v) => T + (H - T - B) * (1 - v / max);
     const last = s.perSprint.reduce((k, sp, i) => (sp.dal <= t ? i : k), -1);   // ultimo sprint iniziato
     const real = [[0, 0], ...cum.slice(0, last + 1).map((v, i) => [i + 1, v])];
     const grid = [0, .25, .5, .75, 1].map((f) => `<line x1="${L}" x2="${W - R}" y1="${y(max * f)}" y2="${y(max * f)}" class="c-grid"/><text x="${L - 8}" y="${y(max * f) + 4}" text-anchor="end" class="c-txt">${num(Math.round(max * f))}</text>`).join("");
     const xl = s.perSprint.map((sp, i) => `<text x="${x(i + 1)}" y="${H - B + 20}" text-anchor="middle" class="c-txt">${esc(sp.id)}</text>`).join("");
     const pts = real.map(([i, v]) => `${x(i)},${y(v)}`).join(" ");
-    const dots = real.slice(1).map(([i, v]) => `<circle cx="${x(i)}" cy="${y(v)}" r="4" class="c-dot"/>`).join("");
+    const dots = real.slice(1).map(([i, v]) => `<rect x="${x(i) - 6}" y="${y(v) - 6}" width="12" height="12" class="c-dot"/>`).join("");
     $("ore-chart").innerHTML = `<title id="ore-chart-title">Ore cumulate per sprint: ${num(s.svolta)} su ${num(s.prevista)}</title>${grid}${xl}
       <line x1="${x(0)}" y1="${y(0)}" x2="${x(n)}" y2="${y(max)}" class="c-plan"/>
       <polyline points="${pts}" class="c-real"/>${dots}`;
@@ -110,10 +128,11 @@
     const s = summarize(ore), t = today();
     const current = (ore.sprint || []).find((x) => x.dal <= t && t <= x.al);
     $("ore-summary").innerHTML = [
-      ["Ore svolte", `${num(s.svolta)} <small>su ${num(s.prevista)}</small>`, bar(s.svolta, s.prevista, `Ore svolte ${num(s.svolta)} su ${num(s.prevista)}`)],
-      ["Costo delle ore svolte", `${euro(s.costo)} <small>su ${euro(s.costoPrevisto)}</small>`, bar(s.costo, s.costoPrevisto, `Costo ${euro(s.costo)} su ${euro(s.costoPrevisto)}`)],
-      ["Ore residue", `${num(Math.max(s.prevista - s.svolta, 0))}`, current ? `<span class="hint">Sprint in corso: ${esc(current.id)}, dal ${day(current.dal)} al ${day(current.al)}</span>` : ""],
-    ].map(([k, v, extra]) => `<div class="stat"><div class="stat-k">${k}</div><div class="stat-v">${v}</div>${extra}</div>`).join("");
+      [num(s.svolta), `ore svolte su ${num(s.prevista)}`],
+      [euro(s.costo), `spesi su ${euro(s.costoPrevisto)}`],
+      ...(current ? [[esc(current.id), `sprint in corso, fino al ${day(current.al)}`]] : []),
+    ].map(([v, k]) => `<div class="stat"><b>${v}</b><span>${k}</span></div>`).join("");
+    drawBlocks(s); narrow.addEventListener("change", () => drawBlocks(s));
 
     $("ore-persone").innerHTML = Object.entries(s.perPersona).sort((a, b) => nameOf(a[0]).localeCompare(nameOf(b[0]), "it")).map(([p, x]) =>
       `<tr><th scope="row">${esc(nameOf(p))}</th><td class="n">${num(x.svolta)}</td><td class="n">${num(x.prevista)}</td><td class="n">${num(Math.max(x.prevista - x.svolta, 0))}</td><td class="bar-cell">${bar(x.svolta, x.prevista, `${nameOf(p)}: ${num(x.svolta)} ore su ${num(x.prevista)}`)}</td></tr>`).join("");
@@ -126,12 +145,12 @@
     let run = 0;
     const cum = s.perSprint.map((x) => (run += x.svolta));
     $("ore-sprint").innerHTML = s.perSprint.map((x, i) =>
-      `<tr${current && current.id === x.id ? ' aria-current="true"' : ""}><th scope="row">${esc(x.id)}</th><td>${day(x.dal)} – ${day(x.al)}</td><td class="n">${num(x.svolta)}</td><td class="n">${x.dal <= t ? num(cum[i]) : "–"}</td><td class="n">${x.voci}</td></tr>`).join("");
+      `<tr${current && current.id === x.id ? ' aria-current="true"' : ""}><th scope="row" class="m">${esc(x.id)}</th><td class="m">${day(x.dal)} – ${day(x.al)}</td><td class="n">${num(x.svolta)}</td><td class="n">${x.dal <= t ? num(cum[i]) : "–"}</td><td class="n">${x.voci}</td></tr>`).join("");
     drawChart(s, cum, t);
 
     const voci = [...(ore.voci || [])].sort((a, b) => b.data.localeCompare(a.data) || a.persona.localeCompare(b.persona));
     $("ore-voci").innerHTML = voci.length ? voci.map((v) => { const links = refs(v.issue).map((r) => { const u = issueUrl(r); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(r)}<span class="sr-only"> (si apre in una nuova scheda)</span></a>` : esc(r); }).join(", ");
-      return `<tr><td>${day(v.data)}</td><td>${esc(nameOf(v.persona))}</td><td>${esc(roleName(v.ruolo))}</td><td class="n">${num(v.ore)}</td><td>${links}</td><td>${esc(v.nota)}</td></tr>`; }).join("")
+      return `<tr><td class="m">${day(v.data)}</td><td>${esc(nameOf(v.persona))}</td><td>${esc(roleName(v.ruolo))}</td><td class="n">${num(v.ore)}</td><td>${links}</td><td>${esc(v.nota)}</td></tr>`; }).join("")
       : '<tr><td colspan="6" class="empty">Nessuna ora registrata.</td></tr>';
     $("ore-voci-count").textContent = `(${voci.length})`;
     $("ore-warn").hidden = !s.fuoriSprint;
