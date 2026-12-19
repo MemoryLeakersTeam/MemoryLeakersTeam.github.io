@@ -1153,6 +1153,24 @@ window.SITE_DATA = {
     {
       "term": "Intelligenza artificiale",
       "def": "Strumento di supporto alle alle attività del gruppo, che utilizza LLM."
+    },
+    {
+      "term": "Prompt injection",
+      "id": "prompt-injection",
+      "lang": "en",
+      "def": "Attacco in cui un testo inserito nella richiesta cerca di far ignorare al modello le istruzioni ricevute e di fargli eseguire quelle dell'attaccante."
+    },
+    {
+      "term": "Jailbreak",
+      "id": "jailbreak",
+      "lang": "en",
+      "def": "Tentativo di aggirare le regole di sicurezza di un modello linguistico per ottenere risposte che dovrebbe rifiutare."
+    },
+    {
+      "term": "TTL",
+      "id": "ttl",
+      "lang": "en",
+      "def": "(Time To Live) - Durata massima di un dato in cache: quando è trascorsa, il dato scade e non viene più usato."
     }
   ],
   "members": [
