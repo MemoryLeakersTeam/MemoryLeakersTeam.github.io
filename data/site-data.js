@@ -1171,6 +1171,35 @@ window.SITE_DATA = {
       "id": "ttl",
       "lang": "en",
       "def": "(Time To Live) - Durata massima di un dato in cache: quando è trascorsa, il dato scade e non viene più usato."
+    },
+    {
+      "term": "Budget",
+      "lang": "en",
+      "def": "Importo massimo di spesa assegnato a un team o a un utente per un determinato periodo."
+    },
+    {
+      "term": "Soglia di avviso",
+      "def": "Percentuale del budget al cui raggiungimento il sistema genera un avviso per segnalare il livello di spesa raggiunto."
+    },
+    {
+      "term": "Costo fisso di esercizio",
+      "def": "Costo ricorrente necessario per mantenere operativo il servizio, indipendentemente dal suo effettivo utilizzo."
+    },
+    {
+      "term": "Costo effettivo",
+      "def": "Costo effettivamente sostenuto che comprende il costo delle richieste servite dai modelli, quello delle operazioni della cache (embedding ed eventuale elaborazione del contesto) e il costo fisso di esercizio."
+    },
+    {
+      "term": "Previsione di spesa",
+      "def": "Stima del costo che sarà sostenuto entro la fine del periodo considerato, calcolata sulla base delle spese storiche."
+    },
+    {
+      "term": "Tolleranza di budget",
+      "def": "Margine di spesa aggiuntivo ammesso rispetto al budget assegnato."
+    },
+    {
+      "term": "Chiave API",
+      "def": "Codice associato a un utente che ne consente l'identificazione."
     }
   ],
   "members": [
