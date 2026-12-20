@@ -1200,6 +1200,11 @@ window.SITE_DATA = {
     {
       "term": "Chiave API",
       "def": "Codice associato a un utente che ne consente l'identificazione."
+    },
+    {
+      "term": "Agente",
+      "id": "agente",
+      "def": "Strumento di intelligenza artificiale che, oltre a rispondere, legge e modifica file ed esegue comandi"
     }
   ],
   "members": [
