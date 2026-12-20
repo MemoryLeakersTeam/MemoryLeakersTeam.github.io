@@ -1205,6 +1205,12 @@ window.SITE_DATA = {
       "term": "Agente",
       "id": "agente",
       "def": "Strumento di intelligenza artificiale che, oltre a rispondere, legge e modifica file ed esegue comandi"
+    },
+    {
+      "term": "Gate",
+      "id": "gate",
+      "lang": "en",
+      "def": "Insieme dei controlli automatici che una pull request deve superare"
     }
   ],
   "members": [
