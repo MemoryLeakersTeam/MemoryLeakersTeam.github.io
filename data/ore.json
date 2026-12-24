@@ -508,6 +508,15 @@
       "ore": 0.5,
       "issue": "Documenti#182",
       "nota": "verifica del Piano di Progetto"
+    },
+    {
+      "id": "2026-12-24-JJ-jacopo24-my1pfrim",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-24",
+      "ruolo": "verificatore",
+      "ore": 3,
+      "issue": "Documenti#190, Documenti#194",
+      "nota": "verifica del gate e del dataset del PoC"
     }
   ]
 }
