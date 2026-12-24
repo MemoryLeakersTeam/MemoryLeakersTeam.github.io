@@ -490,6 +490,15 @@
       "ore": 2,
       "issue": "Documenti#185",
       "nota": "verifica d'insieme dell'Analisi dei Requisiti"
+    },
+    {
+      "id": "2026-12-23-JJ-jacopo24-my1pczn1",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-23",
+      "ruolo": "verificatore",
+      "ore": 1.5,
+      "issue": "Documenti#196",
+      "nota": "misure dello sprint 3 nel Piano di Qualifica"
     }
   ]
 }
