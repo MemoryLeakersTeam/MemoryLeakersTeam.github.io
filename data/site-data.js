@@ -10,6 +10,151 @@ window.SITE_DATA = {
   ],
   "baselines": [
     {
+      "id": "candidatura",
+      "title": "Candidatura",
+      "sub": "Presentazione del gruppo e scelta del capitolato",
+      "items": [
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-10-13",
+          "date": "2026-10-13",
+          "url": "pdf/candidatura/verbali_interni/2026-10-13.pdf",
+          "sorgente": "Candidatura/Verbali_interni/2026-10-13.typ",
+          "versione": "1.0.1"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-10-19",
+          "date": "2026-10-19",
+          "url": "pdf/candidatura/verbali_interni/2026-10-19.pdf",
+          "sorgente": "Candidatura/Verbali_interni/2026-10-19.typ",
+          "versione": "1.0.1"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-10-20",
+          "date": "2026-10-20",
+          "url": "pdf/candidatura/verbali_interni/2026-10-20.pdf",
+          "sorgente": "Candidatura/Verbali_interni/2026-10-20.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-10-23",
+          "date": "2026-10-23",
+          "url": "pdf/candidatura/verbali_interni/2026-10-23.pdf",
+          "sorgente": "Candidatura/Verbali_interni/2026-10-23.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-10-26",
+          "date": "2026-10-26",
+          "url": "pdf/candidatura/verbali_interni/2026-10-26.pdf",
+          "sorgente": "Candidatura/Verbali_interni/2026-10-26.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-10-27",
+          "date": "2026-10-27",
+          "url": "pdf/candidatura/verbali_interni/2026-10-27.pdf",
+          "sorgente": "Candidatura/Verbali_interni/2026-10-27.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-10-22 Vimar firmato",
+          "date": "2026-10-22",
+          "url": "pdf/candidatura/verbali_esterni/2026-10-22-vimar-signed.pdf",
+          "sorgente": "Candidatura/Verbali_esterni/2026-10-22-vimar.typ",
+          "versione": "1.1.0"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-10-22 Ergon firmato",
+          "date": "2026-10-22",
+          "url": "pdf/candidatura/verbali_esterni/2026-10-22-ergon-signed.pdf",
+          "sorgente": "Candidatura/Verbali_esterni/2026-10-22-ergon.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-10-26 Miriade firmato",
+          "date": "2026-10-26",
+          "url": "pdf/candidatura/verbali_esterni/2026-10-26-miriade-signed.pdf",
+          "sorgente": "Candidatura/Verbali_esterni/2026-10-26-miriade.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali interni",
+          "name": "Verbale interno 2026-10-28",
+          "date": "2026-10-28",
+          "url": "pdf/candidatura/verbali_interni/2026-10-28.pdf",
+          "sorgente": "Candidatura/Verbali_interni/2026-10-28.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Generale",
+          "name": "Analisi dei Capitolati",
+          "date": "2026-10-30",
+          "url": "pdf/candidatura/generali/analisi-dei-capitolati.pdf",
+          "sorgente": "Candidatura/Generali/analisi-dei-capitolati.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Generale",
+          "name": "Dichiarazione degli Impegni",
+          "date": "2026-10-29",
+          "url": "pdf/candidatura/generali/Dichiarazione-degli-impegni.pdf",
+          "sorgente": "Candidatura/Generali/Dichiarazione-degli-impegni.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Generale",
+          "name": "Lettera di Presentazione",
+          "date": "2026-10-30",
+          "url": "pdf/candidatura/generali/lettera-di-presentazione.pdf",
+          "pinned": true,
+          "sorgente": "Candidatura/Generali/lettera-di-presentazione.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Generale",
+          "name": "Way of Working",
+          "date": "2026-10-29",
+          "url": "pdf/candidatura/generali/WoW.pdf",
+          "sorgente": "Candidatura/Generali/WoW.typ",
+          "versione": "1.0.0"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-10-26 Var Group firmato",
+          "date": "2026-10-26",
+          "url": "pdf/candidatura/verbali_esterni/2026-10-26-vargroup-signed.pdf",
+          "sorgente": "Candidatura/Verbali_esterni/2026-10-26-vargroup.typ",
+          "versione": "1.0.2"
+        },
+        {
+          "cat": "Diapositive",
+          "name": "Diario di bordo 2026-10-26",
+          "date": "2026-10-26",
+          "url": "pdf/candidatura/diario_di_bordo/2026-10-26.pdf",
+          "sorgente": "Candidatura/Diario_di_bordo/2026-10-26.pdf",
+          "versione": "1875bdbd"
+        },
+        {
+          "cat": "Diapositive",
+          "name": "Diario di bordo 2026-11-02",
+          "date": "2026-11-02",
+          "url": "pdf/candidatura/diario_di_bordo/2026-11-02.pdf",
+          "sorgente": "Candidatura/Diario_di_bordo/2026-11-02.pdf",
+          "versione": "8dd7d92d"
+        }
+      ],
+      "visible": true
+    },
+    {
       "id": "rtb",
       "title": "Requirements & Technology Baseline",
       "titleLang": "en",
@@ -161,151 +306,6 @@ window.SITE_DATA = {
       "sub": "PB: prodotto finale",
       "items": [],
       "visible": false
-    },
-    {
-      "id": "candidatura",
-      "title": "Candidatura",
-      "sub": "Presentazione del gruppo e scelta del capitolato",
-      "items": [
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-10-13",
-          "date": "2026-10-13",
-          "url": "pdf/candidatura/verbali_interni/2026-10-13.pdf",
-          "sorgente": "Candidatura/Verbali_interni/2026-10-13.typ",
-          "versione": "1.0.1"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-10-19",
-          "date": "2026-10-19",
-          "url": "pdf/candidatura/verbali_interni/2026-10-19.pdf",
-          "sorgente": "Candidatura/Verbali_interni/2026-10-19.typ",
-          "versione": "1.0.1"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-10-20",
-          "date": "2026-10-20",
-          "url": "pdf/candidatura/verbali_interni/2026-10-20.pdf",
-          "sorgente": "Candidatura/Verbali_interni/2026-10-20.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-10-23",
-          "date": "2026-10-23",
-          "url": "pdf/candidatura/verbali_interni/2026-10-23.pdf",
-          "sorgente": "Candidatura/Verbali_interni/2026-10-23.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-10-26",
-          "date": "2026-10-26",
-          "url": "pdf/candidatura/verbali_interni/2026-10-26.pdf",
-          "sorgente": "Candidatura/Verbali_interni/2026-10-26.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-10-27",
-          "date": "2026-10-27",
-          "url": "pdf/candidatura/verbali_interni/2026-10-27.pdf",
-          "sorgente": "Candidatura/Verbali_interni/2026-10-27.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali esterni",
-          "name": "Verbale esterno 2026-10-22 Vimar firmato",
-          "date": "2026-10-22",
-          "url": "pdf/candidatura/verbali_esterni/2026-10-22-vimar-signed.pdf",
-          "sorgente": "Candidatura/Verbali_esterni/2026-10-22-vimar.typ",
-          "versione": "1.1.0"
-        },
-        {
-          "cat": "Verbali esterni",
-          "name": "Verbale esterno 2026-10-22 Ergon firmato",
-          "date": "2026-10-22",
-          "url": "pdf/candidatura/verbali_esterni/2026-10-22-ergon-signed.pdf",
-          "sorgente": "Candidatura/Verbali_esterni/2026-10-22-ergon.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali esterni",
-          "name": "Verbale esterno 2026-10-26 Miriade firmato",
-          "date": "2026-10-26",
-          "url": "pdf/candidatura/verbali_esterni/2026-10-26-miriade-signed.pdf",
-          "sorgente": "Candidatura/Verbali_esterni/2026-10-26-miriade.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali interni",
-          "name": "Verbale interno 2026-10-28",
-          "date": "2026-10-28",
-          "url": "pdf/candidatura/verbali_interni/2026-10-28.pdf",
-          "sorgente": "Candidatura/Verbali_interni/2026-10-28.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Generale",
-          "name": "Analisi dei Capitolati",
-          "date": "2026-10-30",
-          "url": "pdf/candidatura/generali/analisi-dei-capitolati.pdf",
-          "sorgente": "Candidatura/Generali/analisi-dei-capitolati.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Generale",
-          "name": "Dichiarazione degli Impegni",
-          "date": "2026-10-29",
-          "url": "pdf/candidatura/generali/Dichiarazione-degli-impegni.pdf",
-          "sorgente": "Candidatura/Generali/Dichiarazione-degli-impegni.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Generale",
-          "name": "Lettera di Presentazione",
-          "date": "2026-10-30",
-          "url": "pdf/candidatura/generali/lettera-di-presentazione.pdf",
-          "pinned": true,
-          "sorgente": "Candidatura/Generali/lettera-di-presentazione.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Generale",
-          "name": "Way of Working",
-          "date": "2026-10-29",
-          "url": "pdf/candidatura/generali/WoW.pdf",
-          "sorgente": "Candidatura/Generali/WoW.typ",
-          "versione": "1.0.0"
-        },
-        {
-          "cat": "Verbali esterni",
-          "name": "Verbale esterno 2026-10-26 Var Group firmato",
-          "date": "2026-10-26",
-          "url": "pdf/candidatura/verbali_esterni/2026-10-26-vargroup-signed.pdf",
-          "sorgente": "Candidatura/Verbali_esterni/2026-10-26-vargroup.typ",
-          "versione": "1.0.2"
-        },
-        {
-          "cat": "Diapositive",
-          "name": "Diario di bordo 2026-10-26",
-          "date": "2026-10-26",
-          "url": "pdf/candidatura/diario_di_bordo/2026-10-26.pdf",
-          "sorgente": "Candidatura/Diario_di_bordo/2026-10-26.pdf",
-          "versione": "1875bdbd"
-        },
-        {
-          "cat": "Diapositive",
-          "name": "Diario di bordo 2026-11-02",
-          "date": "2026-11-02",
-          "url": "pdf/candidatura/diario_di_bordo/2026-11-02.pdf",
-          "sorgente": "Candidatura/Diario_di_bordo/2026-11-02.pdf",
-          "versione": "8dd7d92d"
-        }
-      ],
-      "visible": true
     }
   ],
   "glossary": [

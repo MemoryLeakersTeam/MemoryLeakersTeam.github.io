@@ -1,6 +1,6 @@
-# Sito MemoryLeakers
+# Sito Memory Leakers
 
-Sito statico (HTML, CSS, JavaScript, nessuna dipendenza da installare) del gruppo MemoryLeakers.
+Sito statico (HTML, CSS, JavaScript, nessuna dipendenza da installare) del gruppo Memory Leakers.
 
 ## Provarlo in locale
 
@@ -17,8 +17,8 @@ poi aprire <http://localhost:8000>. Lo script serve le pagine con gli stessi ind
 | Documenti del repository [Documenti](https://github.com/MemoryLeakersTeam/Documenti) | **nulla**: si pubblicano da soli (vedi «Pubblicazione automatica dei documenti») |
 | Altri documenti, glossario, componenti, contatti | pannello admin (`/admin`) oppure a mano `data/site-data.js`; i PDF stanno in `pdf/<tappa>/<categoria>/` |
 | Ore produttive | pannello admin, scheda **Ore** (vedi «Ore produttive») |
-| Componenti del gruppo | `chi-siamo.html` |
-| Contatti | `contatti.html` |
+| Testi delle pagine | il file HTML della pagina (vedi «Struttura») |
+| Colori e caratteri | le variabili in cima a `css/style.css` |
 
 ## Pannello admin (documenti, glossario, componenti, contatti)
 
@@ -28,8 +28,10 @@ Aprire `/admin` (link «Area riservata» nel footer). Serve un token personale d
 - **Gli altri PDF si inseriscono a mano**: si copiano nella cartella `pdf/` del repository (per esempio `pdf/rtb/documenti-esterni/nome.pdf`, con `git` o dal sito di GitHub) e poi, dal pannello, si sceglie il file dall'elenco e lo si collega a una tappa e a una categoria. Il pannello non carica file.
 - In alternativa si può indicare un link esterno.
 - Il token resta nel browser di chi lo inserisce e viene inviato solo a `api.github.com`. Non condividerlo e usa una scadenza breve.
-- Le tappe non hanno numeri e compaiono nell'ordine scelto dal pannello (di default RTB, PoC, PB, Candidatura): nella scheda **Documenti**, sezione «Sezioni visibili sul sito», le frecce ↑↓ cambiano l'ordine. Sempre da lì si sceglie quali tappe mostrare: all'inizio è visibile solo la Candidatura; RTB, PoC e PB si attivano con l'avanzare delle attività (le tappe nascoste spariscono anche dal menu, i loro documenti restano salvati).
-- Nella scheda **Documenti** un documento si può **mettere in evidenza**: resta nella sua categoria ma compare per primo lì dentro con l'etichetta «In evidenza», e la categoria sale in cima alla tappa (casella nel modulo, oppure pulsante «In evidenza» nell'elenco).
+- Le tappe non hanno numeri e compaiono nell'ordine scelto dal pannello (ora Candidatura, RTB, PoC, PB): nella scheda **Documenti**, sezione «Sezioni visibili sul sito», le frecce ↑↓ cambiano l'ordine. Sempre da lì si attivano le tappe con l'avanzare delle attività: una tappa non ancora attiva compare come «Da pubblicare» e non si apre, e i suoi documenti restano salvati.
+- Lo stato di una tappa si ricava da solo: è «Conclusa» quando è attiva una tappa di una revisione successiva, altrimenti è «In corso» (RTB e PoC fanno parte della stessa revisione).
+- Nella scheda **Documenti** un documento si può **mettere in evidenza**: compare in cima alla tabella della sua tappa con l'etichetta «In evidenza» (casella nel modulo, oppure pulsante «In evidenza» nell'elenco).
+- Nella tabella i nomi creati dalla sincronizzazione si vedono senza la data, che ha già una colonna: «Verbale interno 2026-12-01» diventa «Verbale interno». Un nome scritto o cambiato dal pannello si vede com'è.
 - Ogni termine del glossario ha un link diretto, per esempio `…/glossario#capitolato`: l'identificativo nasce dal termine (o lo si fissa nel pannello) e il pulsante «Copia link» lo copia.
 - Tutti i dati stanno in `data/site-data.js`: il pannello lo riscrive, ma si può anche modificare a mano (formato JSON).
 
@@ -77,22 +79,27 @@ Lo stesso controllo (senza `--external`) gira alla fine di ogni sincronizzazione
 
 ## Struttura
 
-- `index.html`, `glossario.html`, `ore.html`, `chi-siamo.html`, `contatti.html`, `404.html`, `admin.html`: pagine (online hanno indirizzi puliti: `/`, `/glossario`, `/ore`, `/chi-siamo`, `/contatti`, `/admin`)
+- `index.html`, `glossario.html`, `ore.html`, `gruppo.html`, `404.html`, `admin.html`: pagine (online hanno indirizzi puliti: `/`, `/glossario`, `/ore`, `/gruppo`, `/admin`)
+- `chi-siamo.html`, `contatti.html`: vecchi indirizzi, portano a `/gruppo`
 - `pdf/`: i PDF pubblicati
-- `css/`, `js/`: stile e script (`js/head.js` disegna la testa a rete neurale)
-- `fonts/`: Inter e Fraunces, ospitati da noi (licenza OFL, vedi i file `OFL-*.txt`)
-- `img/`: logo, icone e immagine di anteprima social
-- `assets/`, `tools/`, `logo/`: materiale di lavoro, **non** pubblicato
+- `css/`, `js/`: stile e script (`js/head.js` disegna la testa che ruota nella home)
+- `fonts/`: IBM Plex Sans e IBM Plex Mono, ospitati da noi (licenza OFL, vedi `OFL-IBM-Plex.txt`)
+- `img/`: logo, cioè chip e nome in un solo disegno (`logo-bianco.svg` sul verde, `logo-verde.svg` sul bianco), blocco sgretolato, icone e immagine di anteprima social. `favicon-512.png` serve per le immagini del profilo
+- `assets/`, `tools/`, `logo/`: modello 3D della testa, strumenti e logo originale, non usati dalle pagine
 
-## Rigenerare la testa 3D
+## Testa della home
+
+`js/head.js` disegna la testa a rete accanto al titolo. Gira da sola e si ferma con il pulsante «Ferma»; parte ferma per chi nel sistema ha scelto di ridurre le animazioni. Fino a 960 px di larghezza non compare e `js/head-data.js` non si scarica.
+
+Per rigenerare i dati della testa:
 
 ```bash
-python3 tools/build_head_graph.py 900   # numero di neuroni
+python3 tools/build_head_graph.py 900   # numero di nodi
 ```
 
 Richiede `numpy` e `scipy`. Legge `assets/LeePerrySmith.glb` e scrive `js/head-data.js`.
 
 ## Crediti
 
-- Modello 3D della testa: [Lee Perry-Smith](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith) (Infinite Realities), licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). La citazione è nel footer del sito e va mantenuta.
-- Font: Inter e Fraunces, licenza SIL OFL 1.1.
+- Font: IBM Plex, © IBM Corp., licenza SIL OFL 1.1.
+- Modello 3D della testa: [Lee Perry-Smith](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith) (Infinite Realities), licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). La citazione è nel piè di pagina della home e va mantenuta.
