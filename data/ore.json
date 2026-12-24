@@ -499,6 +499,15 @@
       "ore": 1.5,
       "issue": "Documenti#196",
       "nota": "misure dello sprint 3 nel Piano di Qualifica"
+    },
+    {
+      "id": "2026-12-24-JJ-jacopo24-my1peelw",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-24",
+      "ruolo": "verificatore",
+      "ore": 0.5,
+      "issue": "Documenti#182",
+      "nota": "verifica del Piano di Progetto"
     }
   ]
 }
