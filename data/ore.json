@@ -481,6 +481,15 @@
       "ore": 2,
       "issue": "Documenti#188, Documenti#189, Documenti#192",
       "nota": "verifica del repository del PoC e dell'avvio in locale"
+    },
+    {
+      "id": "2026-12-22-JJ-jacopo24-my1pbi43",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-22",
+      "ruolo": "verificatore",
+      "ore": 2,
+      "issue": "Documenti#185",
+      "nota": "verifica d'insieme dell'Analisi dei Requisiti"
     }
   ]
 }
