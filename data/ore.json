@@ -517,6 +517,15 @@
       "ore": 3,
       "issue": "Documenti#190, Documenti#194",
       "nota": "verifica del gate e del dataset del PoC"
+    },
+    {
+      "id": "2026-12-24-JJ-jacopo24-my1ph5b1",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-24",
+      "ruolo": "verificatore",
+      "ore": 1,
+      "issue": "Documenti#186, Documenti#203, Documenti#207, Documenti#224",
+      "nota": ""
     }
   ]
 }
