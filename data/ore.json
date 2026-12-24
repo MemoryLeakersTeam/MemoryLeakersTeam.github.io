@@ -472,6 +472,15 @@
       "ore": 3,
       "issue": "Documenti#142",
       "nota": "verifica dell'Analisi dei Requisiti, parte: salvataggio in cache, classificatore e log"
+    },
+    {
+      "id": "2026-12-19-JJ-jacopo24-my1p9vqf",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-19",
+      "ruolo": "verificatore",
+      "ore": 2,
+      "issue": "Documenti#188, Documenti#189, Documenti#192",
+      "nota": "verifica del repository del PoC e dell'avvio in locale"
     }
   ]
 }
