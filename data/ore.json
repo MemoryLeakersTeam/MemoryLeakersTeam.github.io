@@ -463,15 +463,6 @@
       "ore": 3,
       "issue": "Documenti#143",
       "nota": ""
-    },
-    {
-      "id": "2026-12-24-JJ-jacopo24-my1ok8q0",
-      "persona": "JJ-jacopo24",
-      "data": "2026-12-24",
-      "ruolo": "verificatore",
-      "ore": 3,
-      "issue": "Documenti#142",
-      "nota": "verifica dell'Analisi dei Requisiti, parte: salvataggio in cache, classificatore e log"
     }
   ]
 }
