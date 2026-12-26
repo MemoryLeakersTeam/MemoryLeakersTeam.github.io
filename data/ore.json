@@ -535,6 +535,15 @@
       "ore": 6,
       "issue": "Documenti#143",
       "nota": ""
+    },
+    {
+      "id": "2026-12-24-Kyara-Prot-my4aku4i",
+      "persona": "Kyara-Prot",
+      "data": "2026-12-24",
+      "ruolo": "verificatore",
+      "ore": 3,
+      "issue": "Documenti#158, Documenti#185, Documenti#191, Documenti#196, Documenti#201",
+      "nota": ""
     }
   ]
 }
