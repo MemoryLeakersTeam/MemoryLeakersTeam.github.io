@@ -544,6 +544,15 @@
       "ore": 3,
       "issue": "Documenti#158, Documenti#185, Documenti#191, Documenti#196, Documenti#201",
       "nota": ""
+    },
+    {
+      "id": "2026-12-27-JJ-jacopo24-my5q7pxh",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-27",
+      "ruolo": "verificatore",
+      "ore": 1,
+      "issue": "Documenti#184, Documenti#235, Documenti#240",
+      "nota": ""
     }
   ]
 }
