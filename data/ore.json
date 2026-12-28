@@ -580,6 +580,15 @@
       "ore": 2,
       "issue": "Documenti#193",
       "nota": "confronto dei modelli di embedding, su Bedrock e in locale"
+    },
+    {
+      "id": "2026-12-26-ttteo-my6zjo1z",
+      "persona": "ttteo",
+      "data": "2026-12-26",
+      "ruolo": "programmatore",
+      "ore": 3,
+      "issue": "Documenti#194",
+      "nota": "dataset di conversazioni simulate (PoC PR #4)"
     }
   ]
 }
