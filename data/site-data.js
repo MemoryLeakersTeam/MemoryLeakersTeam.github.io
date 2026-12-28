@@ -295,6 +295,14 @@ window.SITE_DATA = {
           "url": "pdf/rtb/diario_di_bordo/2026-12-21.pdf",
           "sorgente": "RTB/Diario_di_bordo/2026-12-21.pdf",
           "versione": "5c7c2494"
+        },
+        {
+          "cat": "Verbali esterni",
+          "name": "Verbale esterno 2026-12-18 Var Group firmato",
+          "date": "2026-12-18",
+          "url": "pdf/rtb/verbali_esterni/2026-12-18-vargroup-signed.pdf",
+          "sorgente": "RTB/Verbali_esterni/2026-12-18-vargroup.typ",
+          "versione": "1.0.0"
         }
       ],
       "visible": true
