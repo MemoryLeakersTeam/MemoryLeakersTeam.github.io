@@ -562,6 +562,15 @@
       "ore": 6,
       "issue": "Documenti#142, Documenti#185, Documenti#184",
       "nota": ""
+    },
+    {
+      "id": "2026-12-16-ttteo-my6zjo19",
+      "persona": "ttteo",
+      "data": "2026-12-16",
+      "ruolo": "programmatore",
+      "ore": 1,
+      "issue": "Documenti#192",
+      "nota": "avvio di LiteLLM 1.91.2 in locale (PoC PR #2)"
     }
   ]
 }
