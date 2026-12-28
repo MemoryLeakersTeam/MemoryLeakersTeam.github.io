@@ -589,6 +589,15 @@
       "ore": 4,
       "issue": "Documenti#195",
       "nota": "cache semantica di base e prima misura (PoC PR #5)"
+    },
+    {
+      "id": "2026-12-22-paolopreve-my75nbss",
+      "persona": "paolopreve",
+      "data": "2026-12-22",
+      "ruolo": "responsabile",
+      "ore": 4,
+      "issue": "Documenti#181, Documenti#182, Documenti#183, Documenti#186, Documenti#187, Documenti#204, Documenti#205",
+      "nota": ""
     }
   ]
 }
