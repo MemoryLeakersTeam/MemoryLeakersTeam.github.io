@@ -589,6 +589,15 @@
       "ore": 3,
       "issue": "Documenti#194",
       "nota": "dataset di conversazioni simulate (PoC PR #4)"
+    },
+    {
+      "id": "2026-12-27-ttteo-my6zjo2b",
+      "persona": "ttteo",
+      "data": "2026-12-27",
+      "ruolo": "programmatore",
+      "ore": 4,
+      "issue": "Documenti#195",
+      "nota": "cache semantica di base e prima misura (PoC PR #5)"
     }
   ]
 }
