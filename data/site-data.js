@@ -888,7 +888,7 @@ window.SITE_DATA = {
     },
     {
       "term": "Responsabile",
-      "def": "Ruolo che coordina il gruppo e lo rappresenta verso l’esterno: pianifica le attività, gestisce le risorse e approva il rilascio dei documenti. Non redige documenti."
+      "def": "Ruolo che coordina il gruppo e lo rappresenta verso l’esterno: pianifica le attività, gestisce le risorse e approva il rilascio dei documenti. Non redige documenti, tranne il Piano di Progetto."
     },
     {
       "term": "Amministratore",
@@ -1168,7 +1168,7 @@ window.SITE_DATA = {
     },
     {
       "term": "Intelligenza artificiale",
-      "def": "Strumento di supporto alle alle attività del gruppo, che utilizza LLM."
+      "def": "Strumento di supporto alle attività del gruppo, che utilizza LLM."
     },
     {
       "term": "Prompt injection",
@@ -1227,6 +1227,35 @@ window.SITE_DATA = {
       "id": "gate",
       "lang": "en",
       "def": "Insieme dei controlli automatici che una pull request deve superare"
+    },
+    {
+      "term": "Cache esatta",
+      "def": "Memoria temporanea che riutilizza una risposta già salvata solo se il testo della nuova richiesta è identico a quello della richiesta salvata. Nel progetto è il termine di confronto per la cache semantica."
+    },
+    {
+      "term": "Dataset",
+      "lang": "en",
+      "def": "Raccolta ordinata di dati usata per provare o misurare un sistema. Nel PoC contiene conversazioni simulate, con l'esito atteso (hit o miss), per misurare la cache semantica."
+    },
+    {
+      "term": "React",
+      "lang": "en",
+      "def": "Libreria JavaScript open source per costruire interfacce web a partire da componenti riutilizzabili. La dashboard di LiteLLM è scritta con React."
+    },
+    {
+      "term": "Target date",
+      "lang": "en",
+      "def": "Data entro cui il verificatore deve aver concluso la verifica di una issue. Viene dopo la Completion date, entro cui l'assegnatario finisce il lavoro."
+    },
+    {
+      "term": "Completion date",
+      "lang": "en",
+      "def": "Data entro cui l'assegnatario finisce il lavoro di una issue e chiede la verifica. Viene prima della Target date, entro cui la verifica deve essere conclusa."
+    },
+    {
+      "term": "Start date",
+      "lang": "en",
+      "def": "Giorno in cui l'attività di una issue può cominciare. Se non è noto, coincide con il giorno di inizio dello sprint."
     }
   ],
   "members": [
