@@ -625,6 +625,15 @@
       "ore": 1.5,
       "issue": "Documenti#236, Documenti#231, Documenti#202, Documenti#195",
       "nota": ""
+    },
+    {
+      "id": "2026-12-28-JJ-jacopo24-my9wrsrt",
+      "persona": "JJ-jacopo24",
+      "data": "2026-12-28",
+      "ruolo": "verificatore",
+      "ore": 0.5,
+      "issue": "Documenti#190, Documenti#205, Documenti#207, Documenti#208, Documenti#229, Documenti#233, Documenti#237",
+      "nota": ""
     }
   ]
 }
